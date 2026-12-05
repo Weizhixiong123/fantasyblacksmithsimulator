@@ -5,7 +5,7 @@ breadcrumbLabel: "Release date & platforms"
 description: "Fantasy Blacksmith Simulator came out on 3 December 2026 on Steam for Windows. Price ($12.99, launch discount until 17 December), DLC, PS5, Xbox and Switch status, Steam Deck and system requirements."
 indexTitle: "Release date, price & platforms"
 indexSummary: "Out now on Steam for Windows. Price, launch discount, DLC, console status and PC requirements."
-order: 6
+order: 9
 shortVersion: "Fantasy Blacksmith Simulator came out on 3 December 2026 on Steam for Windows. It costs $12.99 / £10.49, with 15% off until 17 December. No PS5, Xbox or Switch version has been announced."
 reviewNote: "Prices and details checked on the Steam store page on 5 December 2026. Regional prices vary. Check Steam for your price."
 nextReads:
@@ -13,8 +13,8 @@ nextReads:
     href: "/co-op/"
   - title: "Beginner guide"
     href: "/beginner-guide/"
-  - title: "Bugs and FAQ"
-    href: "/faq/"
+  - title: "Demo and playtest"
+    href: "/demo-and-playtest/"
 ---
 
 <h2 id="release-date">Release date</h2>
@@ -26,7 +26,7 @@ nextReads:
 | Developer | CozyPlay |
 | Publisher | Polden Publishing |
 | Release | 3 December 2026 (full release, not Early Access) |
-| Before launch | Open playtest and demo in mid-2026. The playtest capped the forge at level 3. |
+| Before launch | Public playtest from July 2026, free demo from October. The demo is now removed. See [demo and playtest](/demo-and-playtest/). |
 
 <h2 id="price">Price and DLC</h2>
 

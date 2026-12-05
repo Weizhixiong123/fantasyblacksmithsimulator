@@ -23,6 +23,10 @@
 |---|---|---|
 | `/` | fantasy blacksmith simulator, fantasy blacksmith simulator guide / wiki | `src/pages/index.astro` |
 | `/beginner-guide/` | fantasy blacksmith simulator guide / tips / walkthrough / how to start | `src/content/guides/beginner-guide.md` |
+| `/crafting/` | fantasy blacksmith simulator crafting / stations / weapons / armor / bow / jewelry / recipes | `src/content/guides/crafting.md` |
+| `/materials/` | fantasy blacksmith simulator iron / mithril / orichalcum / astral fragments / reagents | `src/content/guides/materials.md` |
+| `/enchanting/` | fantasy blacksmith simulator enchanting / enchantment station / reputation | `src/content/guides/enchanting.md` |
+| `/demo-and-playtest/` | fantasy blacksmith simulator demo / playtest / demo coop / early access | `src/content/guides/demo-and-playtest.md` |
 | `/co-op/` | fantasy blacksmith simulator co op / multiplayer / how to invite friends / crossplay / demo coop | `src/content/guides/co-op.md` |
 | `/forge-level-and-helpers/` | fantasy blacksmith simulator forge level / quality / legendary / dwarf assistants / enchanting | `src/content/guides/forge-level-and-helpers.md` |
 | `/locations/` | fantasy blacksmith simulator mine / orichalcum / moonshard / elderleaf forest / nightbloom | `src/content/guides/locations.md` |

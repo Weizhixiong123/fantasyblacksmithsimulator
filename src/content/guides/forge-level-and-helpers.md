@@ -5,7 +5,7 @@ breadcrumbLabel: "Forge level & helpers"
 description: "How progression works in Fantasy Blacksmith Simulator: forge levels 3, 6 and 10, Rare, Epic and Legendary quality, the four dwarf assistants and why they need beer."
 indexTitle: "Forge level, quality & helpers"
 indexSummary: "Forge level milestones, Rare to Legendary quality, and hiring all four dwarf assistants."
-order: 3
+order: 5
 shortVersion: "progress comes from leveling your forge. Key milestones are levels 3, 6 and 10. Production stations unlock Rare, Epic and Legendary quality. You can hire four dwarf assistants who forge, gather and guard, and they drink beer."
 reviewNote: "Written in launch week (December 2026) from the Steam store page and achievement list. Exact level requirements and costs aren't confirmed yet. Unlock rates are from the global Steam stats on 5 December 2026."
 nextReads:
@@ -29,6 +29,12 @@ Your forge level is the main progress meter. Three levels have achievements, whi
 
 The store page says upgrades let you expand the shop and smithy, unlock new workstations and enchantment tables, and collect tools. Expect each level to open new stations or recipes.
 
+<h2 id="reputation">Reputation and gold</h2>
+
+You track two resources: **gold** for buying stations, tools and materials, and **reputation** for some unlocks. The community wiki lists the first Enchantment Station at forge level 5 for 500 gold *plus* 1,400 reputation, so don't let reputation fall behind. See [enchanting](/enchanting/#unlock).
+
+Early costs to plan for, also from the community wiki: smelter 75g, Weapons Station 100g, Wrench 100g (repairs a damaged station).
+
 <h2 id="quality">Item quality: Rare, Epic, Legendary</h2>
 
 Quality is unlocked **per production station**. The achievement for Rare says "at a production station", so each station probably has its own quality track.
@@ -50,10 +56,12 @@ There are **four dwarf assistants**. The store page says helpers can forge gear,
 - **Beer:** your workers drink beer. Having them finish their first barrel unlocks *Beer Is a Business Expense*. Keep a barrel stocked.
 - **Guarding:** a guard is the long-term answer to goblins and thieves.
 
+In the demo, besides assistants you could also bring in a **bard** to change the workshop's atmosphere.
+
 Some players report an assistant that won't work. If that happens, check the [FAQ](/faq/#assistant).
 
 <h2 id="enchanting">Enchanting</h2>
 
 You can infuse swords and armor with spells at an enchantment table. More enchantment tables unlock as you upgrade. Your first enchant unlocks *It's Not Witchcraft*. In co-op, one player can forge while another enchants.
 
-Enchant recipes and effects aren't documented yet. We'll add them once we've confirmed them.
+Unlock costs and recipes are in the [enchanting guide](/enchanting/).

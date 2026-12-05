@@ -10,8 +10,8 @@ shortVersion: "clean the workshop, smelt your first ingots, craft one item, open
 extraAnswer: "Bought something from the trader and can't find it? Hold Tab to open the menu. That's the developer's own tip."
 reviewNote: "Written in launch week (December 2026) from the Steam store page, the achievement list and Steam discussions. Not yet tested step by step in-game, so check against your build."
 nextReads:
-  - title: "Forge level, quality and dwarf assistants"
-    href: "/forge-level-and-helpers/"
+  - title: "Crafting guide"
+    href: "/crafting/"
   - title: "Locations: mines and forest"
     href: "/locations/"
   - title: "Co-op guide"
@@ -37,7 +37,7 @@ The first smelt unlocks *It's Getting Hot in Here*.
 
 <h2 id="craft">3. Craft your first item</h2>
 
-Place your ingots at a production station and forge the item. Hammering is a timing mini-game.
+Place your ingots at a production station and forge the item. Hammering is a timing mini-game. Failing doesn't cost materials, so just retry. All stations and items are in the [crafting guide](/crafting/).
 
 - A few players report hammer strikes failing even when they hit the center, or a station refusing ingots. These threads have no fix yet. See the [FAQ](/faq/#forging) for what to try.
 - Your first item unlocks *I Made This!*.

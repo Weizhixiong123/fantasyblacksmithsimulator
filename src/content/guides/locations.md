@@ -5,7 +5,7 @@ breadcrumbLabel: "Locations"
 description: "Where to find metals, gems and magic wood in Fantasy Blacksmith Simulator: the Forgotten Dwarven Mine and its Orichalcum zone, Moonshard Mine, Elderleaf Forest and Nightbloom Flowers."
 indexTitle: "Locations"
 indexSummary: "Forgotten Dwarven Mine, Orichalcum zone, Moonshard Mine, Elderleaf Forest and night-only Nightbloom Flowers."
-order: 4
+order: 6
 shortVersion: "you teleport from your workshop to gathering areas. The Forgotten Dwarven Mine has metals and goes deep down to an Orichalcum zone. Moonshard Mine and Elderleaf Forest come later. Nightbloom Flowers can only be gathered at night."
 reviewNote: "Written in launch week (December 2026) from the Steam store page and achievement list. Resource lists per area aren't confirmed yet."
 nextReads:
@@ -21,7 +21,7 @@ The store page says you go out into the world for "precious metals, radiant gems
 
 <h2 id="forgotten-mine">Forgotten Dwarven Mine</h2>
 
-The first gathering area most players visit. 55.4% of players have teleported here (*Diggy Diggy Hole*). The store page calls it the Forgotten Mines.
+The first gathering area most players visit, with iron and mithril. See [materials](/materials/#metals). 55.4% of players have teleported here (*Diggy Diggy Hole*). The store page calls it the Forgotten Mines.
 
 <h3 id="orichalcum">Orichalcum zone</h3>
 
@@ -29,7 +29,7 @@ The mine goes deep. Reaching the **Orichalcum zone** unlocks *How Deep Does This
 
 <h2 id="elderleaf-forest">Elderleaf Forest</h2>
 
-A forest area. 34.4% of players have teleported here (*Touch Grass*). The store page mentions a **Magic Glade** as a source of magic wood. It may be the same place or part of it. Not yet confirmed.
+A forest area. 34.4% of players have teleported here (*Touch Grass*). The store page and the developer's announcement mention a **Magic Glade** with "glowing gems and rare magical wood". It may be the same place as Elderleaf Forest or part of it. Not yet confirmed.
 
 <h3 id="nightbloom">Nightbloom Flower</h3>
 
@@ -43,4 +43,4 @@ A second mine, reached by fewer players (21.8%, *Oooh, Shiny Rocks!*). The achie
 
 - **Hire a gatherer.** Dwarf assistants can gather materials for you. See [dwarf assistants](/forge-level-and-helpers/#assistants).
 - **Split up in co-op.** One player gathers while the other keeps the forge running.
-- **Astral Fragments** come up in the Steam discussions. We're checking where to find them.
+- **Astral Fragments** aren't found in any location. The developer says they're shop only. See [materials](/materials/#astral-fragments).

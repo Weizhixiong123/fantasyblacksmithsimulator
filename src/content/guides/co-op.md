@@ -5,10 +5,10 @@ breadcrumbLabel: "Co-op"
 description: "How multiplayer works in Fantasy Blacksmith Simulator: how to invite friends through Steam, private vs public sessions, crossplay, and fixes for MP deactivated and join errors."
 indexTitle: "Co-op and multiplayer"
 indexSummary: "How to invite friends, why to use a private session, crossplay, and multiplayer fixes."
-order: 2
-shortVersion: "host a private session, then invite friends from your Steam friends list. Steam must be running. There's no lobby code and no crossplay, since the game is only on Steam for Windows."
+order: 7
+shortVersion: "host a private session, then invite friends from your Steam friends list. Steam must be running. Up to four players. There's no lobby code and no crossplay, since the game is only on Steam for Windows."
 extraAnswer: "Avoid public sessions. One player reports a stranger joining and stealing money from the shop."
-reviewNote: "Based on the Steam store page and replies in the Steam discussions as of 5 December 2026. The co-op player limit isn't confirmed yet."
+reviewNote: "Based on the Steam store page and replies in the Steam discussions as of 5 December 2026. The four-player limit comes from the publisher's announcement as reported by GameSpace and Inven Global."
 nextReads:
   - title: "Release date, price and platforms"
     href: "/release-date-price-platforms/"
@@ -37,7 +37,7 @@ Use a **private** or friends-only session. In the Steam discussions a player rep
 
 <h2 id="players">How many players?</h2>
 
-Not confirmed. The store page only says "solo or with friends in co-op" and doesn't give a player limit. We'll update this once it's confirmed.
+**Up to four players.** That figure is from the publisher's announcement, as reported by GameSpace and Inven Global. The Steam store page itself only says "solo or with friends in co-op".
 
 <h2 id="crossplay">Crossplay</h2>
 
@@ -47,7 +47,7 @@ Not confirmed. The store page only says "solo or with friends in co-op" and does
 
 - **"Steam application not running. MP deactivated"**: Steam isn't connected. Players report that fully restarting Steam and launching the game from the library fixes it.
 - **Friend can't join a public lobby**: switch to a private session and send a Steam invite instead. The developer recommends this and says they're working on a fix.
-- **Joining during the playtest or demo**: the July 2026 playtest had the same issues. The full game uses the same invite flow.
+- **Joining during the playtest or demo**: the July 2026 playtest had the same issues. The full game uses the same invite flow. The demo has now been removed. See [demo and playtest](/demo-and-playtest/).
 
 <h2 id="tips">Co-op tips</h2>
 
