@@ -3,40 +3,65 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 const faqs = [
   {
-    id: 'fps',
+    id: 'forging',
     open: true,
-    question: 'Why do items fly around the shop?',
-    answer: "The game can run at hundreds of frames per second, which makes physics unstable. Turn on V-Sync or cap your frame rate to your monitor's refresh rate.",
+    question: 'Forging is not working or the station won\'t take my ingots',
+    answer: "Some players report hammer strikes failing even when they hit the center, or a workbench refusing ingots. There's no official fix yet. Make sure the ingot matches what the recipe needs and that the station is unlocked at your forge level. If it still fails, restart the game and report it in the Steam discussions.",
   },
   {
-    id: 'minigames',
-    question: 'Mini-games feel too fast or break',
-    answer: 'Same cause. Cap your frame rate. If metal colors are hard to read, lower graphics settings and raise brightness.',
+    id: 'trader',
+    question: 'Items bought from the trader are not in my inventory',
+    answer: 'Hold Tab to open the menu. That\'s the developer\'s reply in the Steam discussions. It also gets you past the clean-up quest if the mop seems to be missing.',
   },
   {
-    id: 'assembly',
-    question: "The assembly table won't accept my parts",
-    answer: 'Players report that assembling one sword with cheap default parts often clears it. Then try your chosen parts again.',
+    id: 'multiplayer',
+    question: '"Steam application not running. MP deactivated"',
+    answer: 'Co-op needs Steam running in the background. Players report that restarting Steam and then launching the game from your Steam library clears the error. Full multiplayer help is in the <a href="/co-op/">co-op guide</a>.',
   },
   {
-    id: 'melted',
-    question: 'My finished blade disappeared or melted',
-    answer: "A finished blade left in the furnace can melt back down. Take pieces out as soon as they're done.",
+    id: 'warehouse',
+    question: 'Warehouse bug: I can\'t interact with the warehouse',
+    answer: "Players have reported the warehouse storage becoming uninteractable, often after upgrading the forge to level 3, while the ingot storage next to it still works. A reply in the Steam discussions says the team knows about this warehouse bug and is working on a fix. Until it's patched, try saving, then reloading or restarting the game. Keep the items you need right now in other storage.",
   },
   {
-    id: 'names',
-    question: 'How do I see what an item is called?',
-    answer: "Community guides say you can press T while holding an item to show its name. Key bindings can change, so check your controls menu if it doesn't work.",
+    id: 'ai',
+    question: 'Does Fantasy Blacksmith Simulator use AI?',
+    answer: "As of 5 December 2026 the Steam store page shows no AI-generated content disclosure, which Steam requires developers to add if they use AI. Some players suspect the item icons are AI-generated, but the developer hasn't publicly answered that thread. Check the store page for any disclosure added later.",
   },
   {
-    id: 'simulator',
-    question: 'Is this the same game as Fantasy Blacksmith Simulator?',
-    answer: "No. This site covers Fantasy Blacksmith, the PC smithing sim by Heaven Brotherhood, published by GrabTheGames. Fantasy Blacksmith Simulator is a different game with different systems, so its guides don't apply here.",
+    id: 'crash',
+    question: 'The game won\'t start (il2cpp error)',
+    answer: "Several players see il2cpp errors at launch. Verify the game files in Steam (Properties > Installed Files > Verify integrity), update your GPU drivers, and check your PC meets the minimum specs: GTX 960 4GB, i3-6100, 8 GB RAM.",
   },
   {
-    id: 'cheats',
-    question: 'Are there cheat codes?',
-    answer: "There's no known built-in cheat code system. Third-party trainers exist, but they can corrupt saves. Back up your save before trying one.",
+    id: 'assistant',
+    question: 'My dwarf assistant won\'t work',
+    answer: "Players have reported this since launch and there's no confirmed fix yet. Check your workers have beer, since the game tracks them drinking it, and that the station they're assigned to has materials.",
+  },
+  {
+    id: 'furniture',
+    question: 'How do I get rid of furniture?',
+    answer: 'One player says there\'s a destroy or break option while you hold the item, shown at the bottom right of the screen (X). Unconfirmed.',
+  },
+  {
+    id: 'controller',
+    question: 'Is there controller or Steam Deck support?',
+    answer: "No controller support. A player quotes the developer saying it isn't planned, and in another reply the developer says they passed the request on to the team. Valve hasn't rated it for Steam Deck yet, but players say it runs well.",
+  },
+  {
+    id: 'coop',
+    question: 'Does it have co-op?',
+    answer: 'Yes, online co-op. Host a private session and invite friends through your Steam friends list. There is no lobby code and no crossplay, and the player limit hasn\'t been confirmed yet. See the <a href="/co-op/">co-op guide</a> for details.',
+  },
+  {
+    id: 'console',
+    question: 'Is it on PS5, Xbox or Switch?',
+    answer: 'No. It is only on Steam for Windows, and no console version has been announced. Release date, price and platform details are on the <a href="/release-date-price-platforms/">release date and platforms page</a>.',
+  },
+  {
+    id: 'not-fantasy-blacksmith',
+    question: 'Is this the same game as Fantasy Blacksmith (2019)?',
+    answer: "No. Fantasy Blacksmith Simulator is a 2026 game by CozyPlay, published by Polden Publishing. Fantasy Blacksmith is a different 2019 game by Heaven Brotherhood with different systems. Guides for one don't apply to the other.",
   },
 ];
 
@@ -48,14 +73,14 @@ const jsonLd = {
     name: item.question,
     acceptedAnswer: {
       '@type': 'Answer',
-      text: item.answer,
+      text: item.answer.replace(/<[^>]+>/g, ''),
     },
   })),
 };
 ---
 <BaseLayout
-  title="Fantasy Blacksmith Bugs and FAQ: Flying Items, Mini-games, Assembly"
-  description="Fixes for common Fantasy Blacksmith problems: items flying around, broken mini-games, the assembly table refusing parts, plus how it differs from Fantasy Blacksmith Simulator."
+  title="Fantasy Blacksmith Simulator Bugs & FAQ: Warehouse Bug, Forging, Co-op, AI"
+  description="Fixes for common Fantasy Blacksmith Simulator problems: warehouse bug, forging failing, missing trader items, MP deactivated, il2cpp crashes, plus answers on AI, co-op, consoles and Steam Deck."
   jsonLd={jsonLd}
 >
   <main id="main" class="wrap">
@@ -64,14 +89,14 @@ const jsonLd = {
         <p class="breadcrumb"><a href="/">Home</a> / Bugs and FAQ</p>
         <h1>Bugs and FAQ</h1>
         <div class="answer">
-          <p><strong>Short version:</strong> most odd behavior comes from an uncapped frame rate. Turn on V-Sync or cap your FPS first, then check the specific fixes below.</p>
+          <p><strong>Short version:</strong> the game launched on 3 December 2026 and early bugs are still being patched. Missing trader items: hold Tab. Co-op disabled: restart Steam. Everything else is below.</p>
         </div>
       </div>
 
       {faqs.map((item) => (
         <details id={item.id} open={item.open}>
           <summary>{item.question}</summary>
-          <p>{item.answer}</p>
+          <p set:html={item.answer} />
         </details>
       ))}
 
@@ -79,7 +104,8 @@ const jsonLd = {
         <h2>Read next</h2>
         <ul>
           <li><a href="/beginner-guide/">Beginner guide</a></li>
-          <li><a href="/damascus-guide/">Damascus guide</a></li>
+          <li><a href="/co-op/">Co-op guide</a></li>
+          <li><a href="/release-date-price-platforms/">Release date and platforms</a></li>
         </ul>
       </nav>
     </article>

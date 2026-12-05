@@ -1,67 +1,70 @@
 ---
-title: "Fantasy Blacksmith beginner guide"
-seoTitle: "Fantasy Blacksmith Beginner Guide: Your First Sword, Step by Step"
+title: "Fantasy Blacksmith Simulator beginner guide"
+seoTitle: "Fantasy Blacksmith Simulator Beginner Guide: First Day Tips"
 breadcrumbLabel: "Beginner guide"
-description: "New to Fantasy Blacksmith? Learn the full loop from ore to sale: mining, smelting, forging the blade, assembling a sword and selling it, plus what to skip early."
+description: "New to Fantasy Blacksmith Simulator? The first-day order: clean the workshop, smelt ingots, craft your first item, open the shop, make a sale, then push toward forge level 3."
 indexTitle: "Beginner guide"
-indexSummary: "Your first hour: where to get ore, how forging works, and how to put a sword together."
+indexSummary: "Your first day: clean up, smelt, craft, open the shop and make your first sale."
 order: 1
-shortVersion: "every sword follows the same loop. Get ore, smelt it into ingots, heat and hammer the blade, quench it, grind it, assemble it with a guard, handle and pommel, then sell it."
-extraAnswer: "Early on, make simple swords in batches. Save Damascus and magic for when you have spare gold and materials."
-reviewNote: "Based on community guides. Not yet re-tested in the current build, so check against your game version."
+shortVersion: "clean the workshop, smelt your first ingots, craft one item, open the shop and sell it. Then keep the forge clean, put out fires, chase off goblins and level the forge toward level 3."
+extraAnswer: "Bought something from the trader and can't find it? Hold Tab to open the menu. That's the developer's own tip."
+reviewNote: "Written in launch week (December 2026) from the Steam store page, the achievement list and Steam discussions. Not yet tested step by step in-game, so check against your build."
 nextReads:
-  - title: "Furnace and coke oven"
-    href: "/furnace-and-coke/"
-  - title: "Damascus guide"
-    href: "/damascus-guide/"
+  - title: "Forge level, quality and dwarf assistants"
+    href: "/forge-level-and-helpers/"
+  - title: "Locations: mines and forest"
+    href: "/locations/"
+  - title: "Co-op guide"
+    href: "/co-op/"
 ---
 
-## Before you start: two settings to change
+Fantasy Blacksmith Simulator is a cozy smithing sim by CozyPlay, published by Polden Publishing and released on Steam on 3 December 2026. You restore an old workshop, forge weapons and armor, enchant them and sell them, alone or in online co-op.
 
-- **Turn on V-Sync or cap your frame rate.** The game can run at hundreds of frames per second, which makes physics jumpy and can break mini-games.
-- **Use the "Do not disturb" sign on your door** during long crafting sessions so customers don't interrupt you.
+The early achievements follow the same order most players go through on day one. Over 90% of players have unlocked the first four, so use them as your checklist.
 
-<h2 id="ore">Get ore and fuel</h2>
+<h2 id="clean">1. Clean up the workshop</h2>
 
-You need two things before any forging: ore for the metal and coal for fuel. Early metals are cheap and forgiving, so practice on them. Better metals become available as you progress and unlock new areas.
+The game opens with a dusty workshop and a clean-up quest. You'll need a mop from the trader.
 
-Carry what you need for a few swords at once. Walking back and forth for single loads eats a lot of time.
+- If the mop doesn't show up after you buy it, **hold Tab** to open the menu. The developer posted this in the Steam discussions.
+- Getting the forge to **100% cleanliness** unlocks the achievement *Mom Is Coming Over*. About 70% of players have it, so it's reachable early.
 
-<h2 id="smelting">Smelt ore into ingots</h2>
+<h2 id="smelt">2. Smelt your first ingots</h2>
 
-Turn coal into coke first, then use it to fire the furnace. Load the ore and follow the smelting mini-game. The better you do, the more ingots you get from the same ore. The [furnace and coke guide](/furnace-and-coke/) covers heat control in detail.
+Melt ore into ingots at the forge. The store page describes it as pumping the bellows and melting the ore, and in co-op one player can do this while another works on the next step.
 
-<h2 id="forging">Heat and hammer the blade</h2>
+The first smelt unlocks *It's Getting Hot in Here*.
 
-1. **Heat the ingot** in the forge until it glows bright. Bring it close to forging heat without letting it melt.
-2. **Hammer on the anvil** until each section of the blade is marked done.
-3. **Reheat when the metal darkens.** Cold metal won't shape properly. Go back to the forge, then keep hammering.
-4. **Take the blade out once it's shaped.** A finished blade left in the fire can melt and be wasted.
+<h2 id="craft">3. Craft your first item</h2>
 
-## Quench and finish
+Place your ingots at a production station and forge the item. Hammering is a timing mini-game.
 
-Cool the shaped blade to set it. If you plan a [Damascus blade](/damascus-guide/) or a magic upgrade, this is where those steps fit in. For your first swords, skip them and go straight to grinding.
+- A few players report hammer strikes failing even when they hit the center, or a station refusing ingots. These threads have no fix yet. See the [FAQ](/faq/#forging) for what to try.
+- Your first item unlocks *I Made This!*.
 
-<h2 id="assembly">Grind and assemble</h2>
+Crafting at least one item at **every production station** unlocks *I Can Make Anything*. That's a good mid-term goal because it makes you try every station.
 
-Sharpen the blade at the grindstone. Then fit four parts at the assembly table:
+<h2 id="shop">4. Open the shop and make a sale</h2>
 
-| Part | What it is |
-| --- | --- |
-| Blade | The piece you forged, quenched and ground. |
-| Guard | The crossguard between blade and handle. |
-| Handle | The grip. |
-| Pommel | The weight at the end of the handle. |
+Open your shop to customers (*Please Buy Something*) and sell your first item (*STONKS*). From here the loop is: craft, sell, put the gold into upgrades.
 
-If the table won't accept your parts, assemble a cheap sword with default parts first. Players report this often clears the problem. See [assembly table fixes](/faq/#assembly).
+<h2 id="hazards">5. Fires and goblins</h2>
 
-## Sell and grow
+Two early events interrupt the loop:
 
-Put finished swords on display and sell them to customers. Sales earn gold and reputation. Reputation opens new areas and better materials. The [money guide](/money-and-reputation/) explains what to sell at each stage.
+- **Fires.** Something in the workshop can catch fire. Putting it out unlocks *This Is Fine*. Deal with it right away.
+- **Goblins.** Goblins show up to cause trouble. Chasing one away unlocks *BONK!*. Later, a dwarf assistant can guard the workshop for you.
 
-## Common first-hour mistakes
+<h2 id="next">6. What to aim for next</h2>
 
-- Leaving a finished blade in the furnace.
-- Starting Damascus before you can afford a failed attempt.
-- Fetching materials one at a time.
-- Playing with an uncapped frame rate.
+1. **Forge level 3** (*Almost a Real Blacksmith*). Leveling the forge is the main way to progress. See [forge level and helpers](/forge-level-and-helpers/).
+2. **Rare quality** at a production station (*Not So Common Anymore*).
+3. **Teleport to the Forgotten Dwarven Mine** for better metals. See [locations](/locations/).
+4. **Hire your first dwarf assistant** (*I Have People for That*).
+5. **Enchant your first item** (*It's Not Witchcraft*). Only about a third of players have done this so far, so many people skip it in the first days.
+
+<h2 id="tips">Quick tips</h2>
+
+- **Playing with friends?** Host a private session and invite them through Steam. See the [co-op guide](/co-op/).
+- **No controller support.** A player in the discussions quotes the developer saying it isn't planned. Players say the game runs well on Steam Deck.
+- **Removing furniture.** One player says there's a destroy option while you hold the item, shown at the bottom right of the screen. Unconfirmed.

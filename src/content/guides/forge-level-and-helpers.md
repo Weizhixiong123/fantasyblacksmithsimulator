@@ -1,0 +1,59 @@
+---
+title: "Forge level, item quality and dwarf assistants"
+seoTitle: "Fantasy Blacksmith Simulator Forge Level, Quality Tiers & Dwarf Assistants"
+breadcrumbLabel: "Forge level & helpers"
+description: "How progression works in Fantasy Blacksmith Simulator: forge levels 3, 6 and 10, Rare, Epic and Legendary quality, the four dwarf assistants and why they need beer."
+indexTitle: "Forge level, quality & helpers"
+indexSummary: "Forge level milestones, Rare to Legendary quality, and hiring all four dwarf assistants."
+order: 3
+shortVersion: "progress comes from leveling your forge. Key milestones are levels 3, 6 and 10. Production stations unlock Rare, Epic and Legendary quality. You can hire four dwarf assistants who forge, gather and guard, and they drink beer."
+reviewNote: "Written in launch week (December 2026) from the Steam store page and achievement list. Exact level requirements and costs aren't confirmed yet. Unlock rates are from the global Steam stats on 5 December 2026."
+nextReads:
+  - title: "Locations: mines and forest"
+    href: "/locations/"
+  - title: "All achievements"
+    href: "/achievements/"
+  - title: "Beginner guide"
+    href: "/beginner-guide/"
+---
+
+<h2 id="forge-level">Forge level milestones</h2>
+
+Your forge level is the main progress meter. Three levels have achievements, which makes them good targets:
+
+| Forge level | Achievement | Players who have it |
+|---|---|---|
+| 3 | Almost a Real Blacksmith | 74.4% |
+| 6 | Mom, I Have a Business | 31.3% |
+| 10 | Big Forge Energy | 8.1% |
+
+The store page says upgrades let you expand the shop and smithy, unlock new workstations and enchantment tables, and collect tools. Expect each level to open new stations or recipes.
+
+<h2 id="quality">Item quality: Rare, Epic, Legendary</h2>
+
+Quality is unlocked **per production station**. The achievement for Rare says "at a production station", so each station probably has its own quality track.
+
+| Quality | Achievement | Players who have it |
+|---|---|---|
+| Rare | Not So Common Anymore | 59.2% |
+| Epic | Certified Epic | 20.0% |
+| Legendary | Wait... It's Legendary?! | 3.7% |
+
+The store page also says rare finds from the mines and forest turn into "priceless masterpieces". Higher-tier materials and higher quality should go together.
+
+<h2 id="assistants">Dwarf assistants</h2>
+
+There are **four dwarf assistants**. The store page says helpers can forge gear, gather materials and guard your workshop.
+
+- **First hire:** *I Have People for That* (45.8% of players).
+- **All four:** *Middle Management* (5.2%).
+- **Beer:** your workers drink beer. Having them finish their first barrel unlocks *Beer Is a Business Expense*. Keep a barrel stocked.
+- **Guarding:** a guard is the long-term answer to goblins and thieves.
+
+Some players report an assistant that won't work. If that happens, check the [FAQ](/faq/#assistant).
+
+<h2 id="enchanting">Enchanting</h2>
+
+You can infuse swords and armor with spells at an enchantment table. More enchantment tables unlock as you upgrade. Your first enchant unlocks *It's Not Witchcraft*. In co-op, one player can forge while another enchants.
+
+Enchant recipes and effects aren't documented yet. We'll add them once we've confirmed them.

@@ -1,45 +1,45 @@
 ---
 const steps = [
   {
-    title: 'Gather ore and fuel',
-    tip: 'Mine or buy the ore for the metal you need. Bring coal for the coke oven.',
-    href: '/beginner-guide/#ore',
+    title: 'Clean up the workshop',
+    tip: 'Buy a mop from the trader. If it is missing, hold Tab to open the menu.',
+    href: '/beginner-guide/#clean',
   },
   {
-    title: 'Turn coal into coke and light the furnace',
-    tip: 'Coke burns hotter than coal. Keep the furnace steady, not maxed.',
-    href: '/furnace-and-coke/',
+    title: 'Smelt your first ingots',
+    tip: 'Pump the bellows and melt ore into ingots at the forge.',
+    href: '/beginner-guide/#smelt',
   },
   {
-    title: 'Smelt the ore into ingots',
-    tip: 'A clean smelt gives you more metal from the same ore.',
-    href: '/furnace-and-coke/#smelting',
+    title: 'Craft your first item',
+    tip: 'Hammering is a timing mini-game. Try every production station over time.',
+    href: '/beginner-guide/#craft',
   },
   {
-    title: 'Heat and hammer the blade',
-    tip: 'Reheat when the metal darkens. Never leave a finished blade in the fire.',
-    href: '/beginner-guide/#forging',
+    title: 'Open the shop and make a sale',
+    tip: 'Put out fires and chase off goblins while customers browse.',
+    href: '/beginner-guide/#shop',
   },
   {
-    title: 'Quench, then add Damascus or magic if planned',
-    tip: 'Optional steps raise the price but cost time and materials.',
-    href: '/damascus-guide/',
+    title: 'Reach forge level 3',
+    tip: 'Forge level is the main progress meter. Next targets: 6 and 10.',
+    href: '/forge-level-and-helpers/#forge-level',
   },
   {
-    title: 'Grind and assemble blade, guard, handle and pommel',
-    tip: 'If the assembly table refuses your parts, see the fix in the FAQ.',
-    href: '/beginner-guide/#assembly',
+    title: 'Teleport to the Forgotten Dwarven Mine',
+    tip: 'Better metals live deeper down. The Orichalcum zone is at the bottom.',
+    href: '/locations/#forgotten-mine',
   },
   {
-    title: 'Display and sell the sword',
-    tip: 'Sales earn gold and reputation. Reputation opens new areas.',
-    href: '/money-and-reputation/',
+    title: 'Hire a dwarf assistant and enchant an item',
+    tip: 'Dwarves forge, gather and guard. Keep a barrel of beer stocked.',
+    href: '/forge-level-and-helpers/#assistants',
   },
 ];
 ---
 <div class="forge-run" data-forge-run>
   <div class="forge-run__head">
-    <h2>Sword order checklist</h2>
+    <h2>First-days checklist</h2>
     <p class="forge-run__status" data-status aria-live="polite">0 of 7 done.</p>
   </div>
   <div class="sword-forge" aria-hidden="true">
@@ -95,18 +95,18 @@ const steps = [
   </ol>
   <div class="forge-run__actions">
     <button class="btn" type="button" data-next>Mark next step done</button>
-    <button class="btn btn--quiet" type="button" data-reset>Start a new sword</button>
+    <button class="btn btn--quiet" type="button" data-reset>Reset checklist</button>
   </div>
 </div>
 
 <script>
-// Sword order checklist: tracks one sword run from ore to sale.
+// First-days checklist: tracks early progression milestones.
 // Progress is saved in localStorage so a player can alt-tab back into the game.
 (function () {
   const run = document.querySelector<HTMLElement>("[data-forge-run]");
   if (!run) return;
 
-  const KEY = "fb-sword-run-v1";
+  const KEY = "fbs-first-days-v1";
   const heatColors = ["#8c2312", "#a82e12", "#c23b13", "#d94e14", "#e8701a", "#ef962c", "#f4b942"];
   const boxes = Array.from(run.querySelectorAll<HTMLInputElement>('input[type="checkbox"]'));
   const zones = Array.from(run.querySelectorAll<SVGElement>("[data-blade-zone]"));
@@ -147,7 +147,7 @@ const steps = [
     zones.forEach((z, i) => { z.classList.toggle("is-hot", !!boxes[i]?.checked); });
     run!.style.setProperty("--heat-ratio", String(done / boxes.length));
     if (done === boxes.length) {
-      status!.textContent = "Sword sold. Start the next one.";
+      status!.textContent = "Your forge is up and running. Next: forge level 6.";
     } else {
       const next = boxes.find((b) => !b.checked);
       const title = next?.closest(".step")?.querySelector(".step__title")?.textContent ?? "";

@@ -1,0 +1,74 @@
+---
+title: "Fantasy Blacksmith Simulator release date, price and platforms"
+seoTitle: "Fantasy Blacksmith Simulator Release Date, Price & Platforms (PS5, Xbox, Switch?)"
+breadcrumbLabel: "Release date & platforms"
+description: "Fantasy Blacksmith Simulator came out on 3 December 2026 on Steam for Windows. Price ($12.99, launch discount until 17 December), DLC, PS5, Xbox and Switch status, Steam Deck and system requirements."
+indexTitle: "Release date, price & platforms"
+indexSummary: "Out now on Steam for Windows. Price, launch discount, DLC, console status and PC requirements."
+order: 6
+shortVersion: "Fantasy Blacksmith Simulator came out on 3 December 2026 on Steam for Windows. It costs $12.99 / £10.49, with 15% off until 17 December. No PS5, Xbox or Switch version has been announced."
+reviewNote: "Prices and details checked on the Steam store page on 5 December 2026. Regional prices vary. Check Steam for your price."
+nextReads:
+  - title: "Co-op guide"
+    href: "/co-op/"
+  - title: "Beginner guide"
+    href: "/beginner-guide/"
+  - title: "Bugs and FAQ"
+    href: "/faq/"
+---
+
+<h2 id="release-date">Release date</h2>
+
+**Out now. Released on 3 December 2026** on Steam.
+
+| | |
+|---|---|
+| Developer | CozyPlay |
+| Publisher | Polden Publishing |
+| Release | 3 December 2026 (full release, not Early Access) |
+| Before launch | Open playtest and demo in mid-2026. The playtest capped the forge at level 3. |
+
+<h2 id="price">Price and DLC</h2>
+
+| Item | US price | Launch price (until 17 Dec) |
+|---|---|---|
+| Base game | $12.99 | $11.04 (-15%) |
+| Deluxe Edition (game + both DLC) | $20.97 | $16.05 (-23%) |
+| Supporter Pack DLC | $4.99 | $4.24 |
+| Hellsmiths Outfits Pack DLC | $2.99 | $2.54 |
+
+UK price: £10.49 base, £8.91 during the launch offer. Neither DLC is needed to play.
+
+<h2 id="platforms">Platforms: PS5, Xbox, Switch?</h2>
+
+| Platform | Status |
+|---|---|
+| PC (Steam, Windows 10/11 64-bit) | **Available** |
+| Mac / Linux | Not listed |
+| PS5 / PS4 | Not announced |
+| Xbox Series X\|S / Xbox One | Not announced |
+| Nintendo Switch | Not announced |
+| Steam Deck | Not rated by Valve. Players report it runs well. |
+
+No console version has been announced on the Steam page or in the Steam discussions. Searches for a "Switch" version often turn up **Fantasy Blacksmith Shop Simulator**, which is a different game.
+
+There's **no controller support**, which makes a console port less likely in the short term. A player in the discussions quotes the developer saying controller support isn't planned.
+
+<h2 id="requirements">PC system requirements</h2>
+
+| | Minimum | Recommended |
+|---|---|---|
+| OS | Windows 10/11 64-bit | Windows 10/11 64-bit |
+| CPU | Intel i3-6100 | Ryzen 5 5600X / Intel i5-12400 |
+| GPU | GTX 960 4 GB | RTX 2060 / RX 5600 XT |
+| RAM | 8 GB | 8 GB |
+| Storage | 3 GB | 3 GB |
+| DirectX | 11 | 11 |
+
+<h2 id="languages">Languages</h2>
+
+Full English audio. Interface and subtitles in English, French, German, Japanese, Portuguese (Portugal), Russian, Simplified Chinese and Spanish (Latin America).
+
+<h2 id="reviews">Is it good? Steam reviews</h2>
+
+At launch it's rated **Mostly Positive** on Steam, with about 75% of 160+ reviews positive in the first days. Common complaints in the discussions are early bugs (forging, warehouse, multiplayer joins) and a wish for fewer mini-games. See [bugs and FAQ](/faq/).

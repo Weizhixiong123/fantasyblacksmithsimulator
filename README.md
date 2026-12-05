@@ -1,6 +1,6 @@
-# Fantasy Blacksmith Guide（Astro + pnpm 版）
+# Fantasy Blacksmith Simulator Guide（Astro + pnpm 版）
 
-词根：`Fantasy Blacksmith`（Heaven Brotherhood 开发、GrabTheGames 发行的 PC 游戏，2019 年上架 Steam）。
+词根：`Fantasy Blacksmith Simulator`（CozyPlay 开发、Polden Publishing 发行的 PC 游戏，2026-12-03 在 Steam 发售，app 4461460）。注意不要与 2019 年的另一款游戏 `Fantasy Blacksmith`（Heaven Brotherhood）混淆。
 使用 **Astro 5（纯静态输出）+ Content Collections + `@astrojs/sitemap`** 构建，由 `pnpm` 管理依赖，构建产物 `dist/` 可直接部署到 Cloudflare Pages、Netlify、Vercel 或任意静态托管。
 
 ## 目录结构
@@ -21,12 +21,18 @@
 
 | URL | 目标关键词簇 | 来源文件 |
 |---|---|---|
-| `/` | fantasy blacksmith, fantasy blacksmith guide | `src/pages/index.astro` |
-| `/beginner-guide/` | fantasy blacksmith guide / walkthrough / how to make a sword / tips | `src/content/guides/beginner-guide.md` |
-| `/furnace-and-coke/` | fantasy blacksmith furnace / coke / smelting | `src/content/guides/furnace-and-coke.md` |
-| `/damascus-guide/` | fantasy blacksmith damascus / alchemy table | `src/content/guides/damascus-guide.md` |
-| `/money-and-reputation/` | fantasy blacksmith money / reputation / best sword / achievements | `src/content/guides/money-and-reputation.md` |
-| `/faq/` | fantasy blacksmith bugs / physics / assembly table / cheats / vs simulator | `src/pages/faq.astro` |
+| `/` | fantasy blacksmith simulator, fantasy blacksmith simulator guide / wiki | `src/pages/index.astro` |
+| `/beginner-guide/` | fantasy blacksmith simulator guide / tips / walkthrough / how to start | `src/content/guides/beginner-guide.md` |
+| `/co-op/` | fantasy blacksmith simulator co op / multiplayer / how to invite friends / crossplay / demo coop | `src/content/guides/co-op.md` |
+| `/forge-level-and-helpers/` | fantasy blacksmith simulator forge level / quality / legendary / dwarf assistants / enchanting | `src/content/guides/forge-level-and-helpers.md` |
+| `/locations/` | fantasy blacksmith simulator mine / orichalcum / moonshard / elderleaf forest / nightbloom | `src/content/guides/locations.md` |
+| `/achievements/` | fantasy blacksmith simulator achievements | `src/content/guides/achievements.md` |
+| `/release-date-price-platforms/` | fantasy blacksmith simulator release date / price / platforms / ps5 / xbox / switch / console / steam / review | `src/content/guides/release-date-price-platforms.md` |
+| `/faq/` | fantasy blacksmith simulator warehouse bug / does it use ai / forging not working / il2cpp / steam deck / controller | `src/pages/faq.astro` |
+
+旧游戏页面 `/furnace-and-coke/`、`/damascus-guide/`、`/money-and-reputation/` 已删除，在 `public/_redirects` 里设了 301 跳转（Cloudflare Pages / Netlify 适用）。
+
+内容来源：Steam 商店页、成就页（2026-12-05 抓取，35 个成就中抓到 26 个）、Steam 讨论区。尚未实机逐步验证，各页 `reviewNote` 已注明。
 
 ## 常用命令（pnpm）
 
