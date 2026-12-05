@@ -1,0 +1,27 @@
+---
+import { getCollection, render } from 'astro:content';
+import GuideLayout from '../layouts/GuideLayout.astro';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides');
+  return guides.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+<GuideLayout
+  seoTitle={entry.data.seoTitle}
+  description={entry.data.description}
+  title={entry.data.title}
+  breadcrumbLabel={entry.data.breadcrumbLabel}
+  shortVersion={entry.data.shortVersion}
+  extraAnswer={entry.data.extraAnswer}
+  reviewNote={entry.data.reviewNote}
+  nextReads={entry.data.nextReads}
+>
+  <Content />
+</GuideLayout>

@@ -1,0 +1,15 @@
+---
+interface Props {
+  showFeedbackNote?: boolean;
+}
+
+const { showFeedbackNote = false } = Astro.props;
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Fan-made guide. Not affiliated with Heaven Brotherhood or GrabTheGames. Fantasy Blacksmith and its assets belong to their owners.</p>
+    {showFeedbackNote && (
+      <p>Spotted something outdated? Game updates change mechanics, so tell us what you see in your build.</p>
+    )}
+  </div>
+</footer>

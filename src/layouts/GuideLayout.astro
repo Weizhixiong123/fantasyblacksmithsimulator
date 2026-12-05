@@ -1,0 +1,58 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+interface NextRead {
+  title: string;
+  href: string;
+}
+
+interface Props {
+  seoTitle: string;
+  description: string;
+  title: string;
+  breadcrumbLabel: string;
+  shortVersion: string;
+  extraAnswer?: string;
+  reviewNote: string;
+  nextReads: NextRead[];
+}
+
+const {
+  seoTitle,
+  description,
+  title,
+  breadcrumbLabel,
+  shortVersion,
+  extraAnswer,
+  reviewNote,
+  nextReads,
+} = Astro.props;
+---
+<BaseLayout title={seoTitle} description={description}>
+  <main id="main" class="wrap">
+    <article>
+      <div class="article-head">
+        <p class="breadcrumb"><a href="/">Home</a> / {breadcrumbLabel}</p>
+        <h1>{title}</h1>
+        <div class="answer">
+          <p><strong>Short version:</strong> {shortVersion}</p>
+          {extraAnswer && <p>{extraAnswer}</p>}
+        </div>
+        <p class="review-note">{reviewNote}</p>
+      </div>
+
+      <div class="prose">
+        <slot />
+      </div>
+
+      <nav class="next-read" aria-label="Next">
+        <h2>Read next</h2>
+        <ul>
+          {nextReads.map((item) => (
+            <li><a href={item.href}>{item.title}</a></li>
+          ))}
+        </ul>
+      </nav>
+    </article>
+  </main>
+</BaseLayout>

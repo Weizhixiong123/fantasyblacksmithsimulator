@@ -1,0 +1,79 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ForgeChecklist from '../components/ForgeChecklist.astro';
+
+const guides = (await getCollection('guides')).sort((a, b) => a.data.order - b.data.order);
+
+const siteUrl = Astro.site ? new URL('/', Astro.site).href : '/';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Fantasy Blacksmith Guide',
+  url: siteUrl,
+  about: {
+    '@type': 'VideoGame',
+    name: 'Fantasy Blacksmith',
+    author: { '@type': 'Organization', name: 'Heaven Brotherhood' },
+    publisher: { '@type': 'Organization', name: 'GrabTheGames' },
+    gamePlatform: 'PC',
+  },
+};
+
+const iconPaths: Record<string, string> = {
+  'beginner-guide':
+    'M3 10h6l2-3h9c1.2 0 2 .8 2 2-1.1.9-2.5 1.4-4 1.4h-1.8l.8 4.6H19v2H5v-2h2l.8-3.6C5.4 11.3 3.7 10.6 3 10Z',
+  'furnace-and-coke':
+    'M12 2.5c.8 2.7 3.8 4.5 3.8 7.8a3.8 3.8 0 0 1-7.6 0c0-1.5.6-2.9 1.6-4.1-.1 1.4.7 2.2 1.5 2.4-.5-2-.3-4.1.7-6.1ZM5 19.5h14M7 15.5h10',
+  'damascus-guide':
+    'M9.5 3h5M10.5 3v5.2L6 16.8A2.5 2.5 0 0 0 8.2 20.5h7.6a2.5 2.5 0 0 0 2.2-3.7l-4.5-8.6V3M7.8 14.5h8.4',
+  'money-and-reputation':
+    'M4 15.5l2.2-5h11.6l2.2 5H4Zm2.2-7.5l1.6-3.5h8.4l1.6 3.5H6.2ZM3 19h18',
+};
+---
+<BaseLayout
+  title="Fantasy Blacksmith Guide: Forging, Damascus, Money & Fixes"
+  description="Unofficial Fantasy Blacksmith guide. Follow a sword from ore to sale, learn the furnace and coke oven, make Damascus blades, earn gold and reputation, and fix common bugs."
+  jsonLd={jsonLd}
+  showFeedbackNote={true}
+>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <h1 id="hero-title">Forge your next sword without losing a step</h1>
+      <p class="hero__lede">A player-made guide to Fantasy Blacksmith, the PC smithing sim by Heaven Brotherhood. Tick off each stage as you work. Your progress stays here when you tab back into the game.</p>
+
+      <ForgeChecklist />
+    </section>
+
+    <section class="guide-index wrap" aria-labelledby="guides-title">
+      <h2 id="guides-title">Guides</h2>
+      <ul>
+        {guides.map((guide) => (
+          <li>
+            <a href={`/${guide.id}/`}>
+              <span class="guide-index__title">
+                <svg class="guide-index__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d={iconPaths[guide.id] ?? iconPaths['beginner-guide']} />
+                </svg>
+                <strong>{guide.data.indexTitle}</strong>
+              </span>
+              <span>{guide.data.indexSummary}</span>
+            </a>
+          </li>
+        ))}
+        <li>
+          <a href="/faq/">
+            <span class="guide-index__title">
+              <svg class="guide-index__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 4l6 8-6 8M19 4l-6 8 6 8M9.5 12h5" />
+              </svg>
+              <strong>Bugs and FAQ</strong>
+            </span>
+            <span>Flying items, broken mini-games, stuck assembly, and how this game differs from Fantasy Blacksmith Simulator.</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+</BaseLayout>
