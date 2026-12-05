@@ -46,23 +46,23 @@ const steps = [
     <svg class="sword-svg" viewBox="0 0 760 92" fill="none">
       <defs>
         <radialGradient id="emberGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#e35d14" stop-opacity="0.55" />
-          <stop offset="65%" stop-color="#8c2312" stop-opacity="0.2" />
-          <stop offset="100%" stop-color="#161210" stop-opacity="0" />
+          <stop offset="0%" stop-color="#7fe0d0" stop-opacity="0.42" />
+          <stop offset="60%" stop-color="#b48cff" stop-opacity="0.16" />
+          <stop offset="100%" stop-color="#121b17" stop-opacity="0" />
         </radialGradient>
       </defs>
       <ellipse class="sword-ember-glow" cx="452" cy="46" rx="295" ry="34" fill="url(#emberGlow)" />
 
       <!-- Pommel -->
-      <path d="M12 46 L24 31 L40 37 L40 55 L24 61 Z" fill="#5c4b3e" stroke="#856e5c" stroke-width="1.5" stroke-linejoin="round" />
-      <circle cx="24" cy="46" r="3" fill="#2d2520" />
+      <path d="M12 46 L24 31 L40 37 L40 55 L24 61 Z" fill="#8a6a2e" stroke="#d9a441" stroke-width="1.5" stroke-linejoin="round" />
+      <circle cx="24" cy="46" r="3.2" fill="#7fe0d0" />
 
       <!-- Leather-wrapped grip -->
-      <rect x="40" y="39" width="84" height="14" rx="2" fill="#3a2920" stroke="#5e4d3f" stroke-width="1.5" />
-      <path d="M54 39 L58 53 M70 39 L74 53 M86 39 L90 53 M102 39 L106 53" stroke="#241914" stroke-width="2" />
+      <rect x="40" y="39" width="84" height="14" rx="2" fill="#4a2e1b" stroke="#6b4428" stroke-width="1.5" />
+      <path d="M54 39 L58 53 M70 39 L74 53 M86 39 L90 53 M102 39 L106 53" stroke="#2e1c10" stroke-width="2" />
 
       <!-- Crossguard -->
-      <path d="M124 34 L134 15 Q143 13 147 21 L143 34 L156 32 L156 60 L143 58 L147 71 Q143 79 134 77 L124 58 Z" fill="#6e5a4b" stroke="#937a66" stroke-width="1.5" stroke-linejoin="round" />
+      <path d="M124 34 L134 15 Q143 13 147 21 L143 34 L156 32 L156 60 L143 58 L147 71 Q143 79 134 77 L124 58 Z" fill="#a37a32" stroke="#e7bd62" stroke-width="1.5" stroke-linejoin="round" />
 
       <!-- 7 forged blade segments heating from dull red to yellow-gold -->
       <path class="blade-zone" data-blade-zone="0" d="M156 32 L236 32.7 L236 59.3 L156 60 Z" />
@@ -74,7 +74,7 @@ const steps = [
       <path class="blade-zone" data-blade-zone="6" d="M636 36 L706 38 L744 46 L706 54 L636 56 Z" />
 
       <!-- Center fuller & blade bevel ridge -->
-      <path d="M164 46 L722 46" stroke="rgba(23, 19, 17, 0.55)" stroke-width="2" stroke-linecap="round" />
+      <path d="M164 46 L722 46" stroke="rgba(18, 27, 23, 0.5)" stroke-width="2" stroke-linecap="round" />
       <path d="M164 44.5 L624 44.5" stroke="rgba(255, 232, 200, 0.14)" stroke-width="1" stroke-linecap="round" />
     </svg>
   </div>
@@ -101,13 +101,14 @@ const steps = [
 
 <script>
 // First-days checklist: tracks early progression milestones.
+// The blade climbs the in-game quality ladder: iron, steel, Rare, Epic, Legendary.
 // Progress is saved in localStorage so a player can alt-tab back into the game.
 (function () {
   const run = document.querySelector<HTMLElement>("[data-forge-run]");
   if (!run) return;
 
   const KEY = "fbs-first-days-v1";
-  const heatColors = ["#8c2312", "#a82e12", "#c23b13", "#d94e14", "#e8701a", "#ef962c", "#f4b942"];
+  const heatColors = ["#8f9c97", "#c3cdc6", "#5aa9ff", "#7dbdff", "#9f7cf0", "#c3a0ff", "#f4c04e"];
   const boxes = Array.from(run.querySelectorAll<HTMLInputElement>('input[type="checkbox"]'));
   const zones = Array.from(run.querySelectorAll<SVGElement>("[data-blade-zone]"));
   const status = run.querySelector<HTMLElement>("[data-status]");
@@ -120,9 +121,6 @@ const steps = [
     const stepEl = box.closest<HTMLElement>(".step");
     if (stepEl) {
       stepEl.style.setProperty("--seg-color", color);
-      if (i >= 5) {
-        stepEl.style.setProperty("--seg-ink", "#171311");
-      }
     }
     if (zones[i]) {
       zones[i].style.setProperty("--zone-color", color);
@@ -142,10 +140,12 @@ const steps = [
     } catch { /* ignore */ }
   }
 
-  function render() {
+  function render(fromUser = false) {
     const done = boxes.filter((b) => b.checked).length;
     zones.forEach((z, i) => { z.classList.toggle("is-hot", !!boxes[i]?.checked); });
     run!.style.setProperty("--heat-ratio", String(done / boxes.length));
+    // Shimmer only at the moment a player finishes the list, not on every page load.
+    run!.classList.toggle("is-legendary", fromUser && done === boxes.length);
     if (done === boxes.length) {
       status!.textContent = "Your forge is up and running. Next: forge level 6.";
     } else {
@@ -156,7 +156,7 @@ const steps = [
   }
 
   boxes.forEach((b) => {
-    b.addEventListener("change", () => { save(); render(); });
+    b.addEventListener("change", () => { save(); render(true); });
   });
 
   resetBtn.addEventListener("click", () => {
@@ -171,7 +171,7 @@ const steps = [
     if (!next) return;
     next.checked = true;
     save();
-    render();
+    render(true);
   });
 
   load();
