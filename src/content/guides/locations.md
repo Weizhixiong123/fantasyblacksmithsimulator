@@ -5,7 +5,7 @@ breadcrumbLabel: "Locations"
 description: "Where to find metals, gems and magic wood in Fantasy Blacksmith Simulator: the Forgotten Dwarven Mine and its Orichalcum zone, Moonshard Mine, Elderleaf Forest and Nightbloom Flowers."
 indexTitle: "Locations"
 indexSummary: "Forgotten Dwarven Mine, Orichalcum zone, Moonshard Mine, Elderleaf Forest and night-only Nightbloom Flowers."
-order: 6
+order: 8
 shortVersion: "you teleport from your workshop to gathering areas. The Forgotten Dwarven Mine has metals and goes deep down to an Orichalcum zone. Moonshard Mine and Elderleaf Forest come later. Nightbloom Flowers can only be gathered at night."
 reviewNote: "Written in launch week (December 2026) from the Steam store page and achievement list. Resource lists per area aren't confirmed yet."
 nextReads:

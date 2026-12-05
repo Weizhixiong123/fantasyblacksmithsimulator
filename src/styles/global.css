@@ -430,6 +430,72 @@ strong { color: #fbf3e2; }
 
 /* ---------- Article pages ---------- */
 
+/* One reading column shared by the title, answer and body, so nothing
+   runs wider than the text. On wide screens the page contents sit to
+   the right, aligned with the header's right edge. */
+.page-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.page-main {
+  max-width: 46rem;
+  min-width: 0;
+}
+.page-main h1 { font-size: clamp(2.2rem, 4.6vw, 3.25rem); }
+.page-main .answer,
+.page-main .review-note,
+.page-main .prose,
+.page-main .shot,
+.page-main table,
+.page-main details,
+.page-main .next-read { max-width: none; }
+
+.page-toc { display: none; }
+
+@media (min-width: 68rem) {
+  .page-grid {
+    grid-template-columns: minmax(0, 46rem) 15rem;
+    justify-content: space-between;
+    column-gap: var(--space-5);
+  }
+  .page-toc {
+    display: block;
+    position: sticky;
+    top: var(--space-3);
+    align-self: start;
+    max-height: calc(100vh - 3rem);
+    overflow-y: auto;
+    margin-top: 9.5rem;
+    padding: var(--space-2) 0 var(--space-2) var(--space-2);
+    border-left: 3px solid var(--oak);
+  }
+}
+.page-toc__title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: var(--candle);
+}
+.page-toc ol {
+  list-style: none;
+  margin: var(--space-1) 0 0;
+  padding: 0;
+}
+.page-toc li { margin: 0; }
+.page-toc li + li { margin-top: 0.15rem; }
+.page-toc a {
+  display: block;
+  padding: 0.25rem 0;
+  font-size: 0.98rem;
+  line-height: 1.35;
+  color: var(--sage-ash);
+  text-decoration: none;
+}
+.page-toc a:hover { color: var(--brass-bright); }
+
+/* Anchor jumps land below the top edge, not flush against it */
+.prose [id], details[id] { scroll-margin-top: var(--space-3); }
+
 .article-head {
   padding: var(--space-4) 0 var(--space-2);
 }

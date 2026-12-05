@@ -5,7 +5,7 @@ breadcrumbLabel: "Forge level & helpers"
 description: "How progression works in Fantasy Blacksmith Simulator: forge levels 3, 6 and 10, Rare, Epic and Legendary quality, the four dwarf assistants and why they need beer."
 indexTitle: "Forge level, quality & helpers"
 indexSummary: "Forge level milestones, Rare to Legendary quality, and hiring all four dwarf assistants."
-order: 5
+order: 6
 shortVersion: "progress comes from leveling your forge. Key milestones are levels 3, 6 and 10. Production stations unlock Rare, Epic and Legendary quality. You can hire four dwarf assistants who forge, gather and guard, and they drink beer."
 reviewNote: "Written in launch week (December 2026) from the Steam store page and achievement list. Exact level requirements and costs aren't confirmed yet. Unlock rates are from the global Steam stats on 5 December 2026."
 nextReads:

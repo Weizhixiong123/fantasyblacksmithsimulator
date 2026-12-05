@@ -6,7 +6,7 @@ const faqs = [
     id: 'forging',
     open: true,
     question: 'Forging is not working or the station won\'t take my ingots',
-    answer: "Some players report hammer strikes failing even when they hit the center, or a workbench refusing ingots. There's no official fix yet. Make sure the ingot matches what the recipe needs and that the station is unlocked at your forge level. If it still fails, restart the game and report it in the Steam discussions.",
+    answer: 'If the forge won\'t take ingots, keep the ingots and the hilt in your inventory, then add coal and water to the forge. Players report this works. If hammer strikes fail, update to 1.0.2 and turn on V-Sync or an FPS limit. Full steps are in <a href="/crafting/#forging-problems">forging problems</a>.',
   },
   {
     id: 'trader',
@@ -29,6 +29,16 @@ const faqs = [
     answer: "As of 5 December 2026 the Steam store page shows no AI-generated content disclosure, which Steam requires developers to add if they use AI. Some players suspect the item icons are AI-generated, but the developer hasn't publicly answered that thread. Check the store page for any disclosure added later.",
   },
   {
+    id: 'stutter',
+    question: 'Stuttery movement or keybinds not saving',
+    answer: 'Update the game. Patch 1.0.1 fixed key rebinding, and 1.0.2 added an FPS limit and V-Sync to the settings, which fixes stutter. See <a href="/fixes/#stutter">fixes and troubleshooting</a>.',
+  },
+  {
+    id: 'thief',
+    question: 'Someone stole gold from my shop',
+    answer: 'That happens in public sessions. The game defaults to public and doesn\'t remember your choice, so set it to private or friends-only each time. See <a href="/shop-and-workers/#thief">thieves</a>.',
+  },
+  {
     id: 'astral-fragments',
     question: 'Where do I get Astral Fragments?',
     answer: 'From the shop only. The developer confirmed it on Steam: "Yes, shop only." See <a href="/materials/#astral-fragments">materials</a>.',
@@ -41,12 +51,12 @@ const faqs = [
   {
     id: 'crash',
     question: 'The game won\'t start (il2cpp error)',
-    answer: "Several players see il2cpp errors at launch. Verify the game files in Steam (Properties > Installed Files > Verify integrity), update your GPU drivers, and check your PC meets the minimum specs: GTX 960 4GB, i3-6100, 8 GB RAM.",
+    answer: 'Launch the game with the Play button in Steam, verify the game files, and check your antivirus hasn\'t quarantined GameAssembly.dll. The full checklist is in <a href="/fixes/#il2cpp">fixes and troubleshooting</a>.',
   },
   {
     id: 'assistant',
     question: 'My dwarf assistant won\'t work',
-    answer: "Players have reported this since launch and there's no confirmed fix yet. Check your workers have beer, since the game tracks them drinking it, and that the station they're assigned to has materials.",
+    answer: 'Put ore and coal in a cupboard the assistant can reach, repair the station, leave free storage for the output, and keep beer stocked. The developer reminded players about the beer. Details are in <a href="/shop-and-workers/#assistant-not-working">shop and workers</a>.',
   },
   {
     id: 'furniture',
@@ -93,8 +103,8 @@ const jsonLd = {
   description="Fixes for common Fantasy Blacksmith Simulator problems: warehouse bug, forging failing, missing trader items, MP deactivated, il2cpp crashes, plus answers on AI, co-op, consoles and Steam Deck."
   jsonLd={jsonLd}
 >
-  <main id="main" class="wrap">
-    <article>
+  <main id="main" class="wrap page-grid">
+    <article class="page-main">
       <div class="article-head">
         <p class="breadcrumb"><a href="/">Home</a> / Bugs and FAQ</p>
         <h1>Bugs and FAQ</h1>
@@ -124,5 +134,14 @@ const jsonLd = {
         </ul>
       </nav>
     </article>
+
+    <nav class="page-toc" aria-label="Questions on this page">
+      <p class="page-toc__title">Questions</p>
+      <ol>
+        {faqs.map((item) => (
+          <li><a href={`#${item.id}`}>{item.question}</a></li>
+        ))}
+      </ol>
+    </nav>
   </main>
 </BaseLayout>

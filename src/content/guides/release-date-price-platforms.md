@@ -1,11 +1,11 @@
 ---
 title: "Fantasy Blacksmith Simulator release date, price and platforms"
-seoTitle: "Fantasy Blacksmith Simulator Release Date, Price & Platforms (PS5, Xbox, Switch?)"
+seoTitle: "Fantasy Blacksmith Simulator Release Date, Price, Platforms & Controller Support"
 breadcrumbLabel: "Release date & platforms"
 description: "Fantasy Blacksmith Simulator came out on 3 December 2026 on Steam for Windows. Price ($12.99, launch discount until 17 December), DLC, PS5, Xbox and Switch status, Steam Deck and system requirements."
 indexTitle: "Release date, price & platforms"
 indexSummary: "Out now on Steam for Windows. Price, launch discount, DLC, console status and PC requirements."
-order: 9
+order: 11
 shortVersion: "Fantasy Blacksmith Simulator came out on 3 December 2026 on Steam for Windows. It costs $12.99 / £10.49, with 15% off until 17 December. No PS5, Xbox or Switch version has been announced."
 reviewNote: "Prices and details checked on the Steam store page on 5 December 2026. Regional prices vary. Check Steam for your price."
 nextReads:
@@ -58,6 +58,18 @@ UK price: £10.49 base, £8.91 during the launch offer. Neither DLC is needed to
 No console version has been announced on the Steam page or in the Steam discussions. Searches for a "Switch" version often turn up **Fantasy Blacksmith Shop Simulator**, which is a different game.
 
 There's **no controller support**, which makes a console port less likely in the short term. A player in the discussions quotes the developer saying controller support isn't planned.
+
+<h2 id="controller">Controller support</h2>
+
+**No controller support.** It's keyboard and mouse only, since many mini-games rely on mouse movement. On the "Add controller support" thread the developer said they "passed the idea on to the team", and a player quotes an earlier developer reply saying there won't be controller support. Players on **Steam Deck** say it "works great" using the Deck's own controls.
+
+<h2 id="early-access">Full release or Early Access?</h2>
+
+**Full release.** The publisher answered this on Steam before launch: "It'll be a full release, so you'll get the complete game." Patches are still coming (1.0.1 and 1.0.2 shipped in the first days). See [fixes](/fixes/#update).
+
+<h2 id="deluxe">Deluxe Edition bundle</h2>
+
+The Deluxe Edition bundles the game with the **Supporter Pack** and **Hellsmiths Outfits Pack** DLC. At launch, clicking the bundle's title sometimes redirected to the Steam home page. The developer called it "a Steam store issue". You can still **add it to the cart** from the game's store page.
 
 <h2 id="requirements">PC system requirements</h2>
 

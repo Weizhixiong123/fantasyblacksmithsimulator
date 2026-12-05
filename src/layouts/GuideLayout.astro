@@ -1,6 +1,11 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 
+interface TocItem {
+  id: string;
+  text: string;
+}
+
 interface NextRead {
   title: string;
   href: string;
@@ -15,6 +20,7 @@ interface Props {
   extraAnswer?: string;
   reviewNote: string;
   nextReads: NextRead[];
+  toc?: TocItem[];
 }
 
 const {
@@ -26,11 +32,12 @@ const {
   extraAnswer,
   reviewNote,
   nextReads,
+  toc = [],
 } = Astro.props;
 ---
 <BaseLayout title={seoTitle} description={description}>
-  <main id="main" class="wrap">
-    <article>
+  <main id="main" class="wrap page-grid">
+    <article class="page-main">
       <div class="article-head">
         <p class="breadcrumb"><a href="/">Home</a> / {breadcrumbLabel}</p>
         <h1>{title}</h1>
@@ -54,5 +61,16 @@ const {
         </ul>
       </nav>
     </article>
+
+    {toc.length > 1 && (
+      <nav class="page-toc" aria-label="On this page">
+        <p class="page-toc__title">On this page</p>
+        <ol>
+          {toc.map((item) => (
+            <li><a href={`#${item.id}`}>{item.text}</a></li>
+          ))}
+        </ol>
+      </nav>
+    )}
   </main>
 </BaseLayout>

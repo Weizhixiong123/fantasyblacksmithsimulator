@@ -12,6 +12,12 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+
+// Guides use raw <h2 id="..."> headings, so build the page contents list from the source.
+const toc = [...(entry.body ?? '').matchAll(/<h2 id="([^"]+)">([\s\S]*?)<\/h2>/g)].map((m) => ({
+  id: m[1],
+  text: m[2].replace(/<[^>]+>/g, '').trim(),
+}));
 ---
 <GuideLayout
   seoTitle={entry.data.seoTitle}
@@ -22,6 +28,7 @@ const { Content } = await render(entry);
   extraAnswer={entry.data.extraAnswer}
   reviewNote={entry.data.reviewNote}
   nextReads={entry.data.nextReads}
+  toc={toc}
 >
   <Content />
 </GuideLayout>

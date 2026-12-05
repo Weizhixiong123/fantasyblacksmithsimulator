@@ -5,7 +5,7 @@ breadcrumbLabel: "Achievements"
 description: "Every known Fantasy Blacksmith Simulator achievement with what it takes and how many players have it, from STONKS and BONK! to Legendary quality, forge level 10 and the Orichalcum zone."
 indexTitle: "Achievements"
 indexSummary: "All known achievements with how-to notes and global unlock rates, rarest last."
-order: 8
+order: 10
 shortVersion: "the game has 35 Steam achievements, 16 of them rare. The hardest so far are crafting every armor type, every weapon type, Legendary quality, reaching the Orichalcum zone and hiring all four dwarf assistants."
 reviewNote: "Unlock rates are the global Steam stats as of 5 December 2026, two days after launch. They'll drop as more players join. 26 of 35 achievements are listed. The rest weren't visible on the Steam page."
 nextReads:

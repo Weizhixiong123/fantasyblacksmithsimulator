@@ -32,6 +32,8 @@
 | `/locations/` | fantasy blacksmith simulator mine / orichalcum / moonshard / elderleaf forest / nightbloom | `src/content/guides/locations.md` |
 | `/achievements/` | fantasy blacksmith simulator achievements | `src/content/guides/achievements.md` |
 | `/release-date-price-platforms/` | fantasy blacksmith simulator release date / price / platforms / ps5 / xbox / switch / console / steam / review | `src/content/guides/release-date-price-platforms.md` |
+| `/fixes/` | fantasy blacksmith simulator il2cpp / mp deactivated / stutter / rebinding keys / fix | `src/content/guides/fixes.md` |
+| `/shop-and-workers/` | fantasy blacksmith simulator assistant not working / prospector / thief / goblins / furniture | `src/content/guides/shop-and-workers.md` |
 | `/faq/` | fantasy blacksmith simulator warehouse bug / does it use ai / forging not working / il2cpp / steam deck / controller | `src/pages/faq.astro` |
 
 旧游戏页面 `/furnace-and-coke/`、`/damascus-guide/`、`/money-and-reputation/` 已删除，在 `public/_redirects` 里设了 301 跳转（Cloudflare Pages / Netlify 适用）。

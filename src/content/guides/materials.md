@@ -5,7 +5,7 @@ breadcrumbLabel: "Materials"
 description: "All known materials in Fantasy Blacksmith Simulator: Iron Ore, Steel, Mithril and Orichalcum ingots, magic wood and gems, enchanting reagents, Nightbloom Flower, and where to get Astral Fragments."
 indexTitle: "Ores and materials"
 indexSummary: "Iron to Orichalcum, wood and gems, enchanting reagents, and Astral Fragments (shop only)."
-order: 3
+order: 4
 shortVersion: "metals go from Iron and Steel to Mithril and then Orichalcum, deep in the Forgotten Dwarven Mine. You chop wood for handles, find gems and magic wood in the forest areas, and buy basics from traders. Astral Fragments come only from the shop."
 reviewNote: "Sources: Inven Global coverage of the developer's announcement, a developer reply on Steam, the achievement list, and the community wiki gamecodex.pro (version 1.0.1). Checked 5 December 2026."
 nextReads:

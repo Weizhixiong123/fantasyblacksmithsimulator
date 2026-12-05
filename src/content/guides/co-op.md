@@ -5,7 +5,7 @@ breadcrumbLabel: "Co-op"
 description: "How multiplayer works in Fantasy Blacksmith Simulator: how to invite friends through Steam, private vs public sessions, crossplay, and fixes for MP deactivated and join errors."
 indexTitle: "Co-op and multiplayer"
 indexSummary: "How to invite friends, why to use a private session, crossplay, and multiplayer fixes."
-order: 7
+order: 9
 shortVersion: "host a private session, then invite friends from your Steam friends list. Steam must be running. Up to four players. There's no lobby code and no crossplay, since the game is only on Steam for Windows."
 extraAnswer: "Avoid public sessions. One player reports a stranger joining and stealing money from the shop."
 reviewNote: "Based on the Steam store page and replies in the Steam discussions as of 5 December 2026. The four-player limit comes from the publisher's announcement as reported by GameSpace and Inven Global."

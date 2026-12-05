@@ -5,7 +5,7 @@ breadcrumbLabel: "Crafting"
 description: "Every production station in Fantasy Blacksmith Simulator: Weapons, Armor, Bow and Jewelry, all 12 craftable items with base values, how crafting mini-games work, and why failing costs nothing."
 indexTitle: "Crafting: stations and items"
 indexSummary: "The four production stations, all 12 items with base values, and how the crafting mini-games work."
-order: 2
+order: 3
 shortVersion: "there are four production stations: Weapons, Armor, Bow and Jewelry. Each has three tiers, so 12 items in total. You smelt ore into ingots, then make each item through a chain of short mini-games. Failing a mini-game doesn't cost you materials."
 extraAnswer: "Craft one item at every station to unlock I Can Make Anything. To get Violence, But Handmade and Safety First-ish, make all three weapon tiers and all three armor tiers."
 reviewNote: "Station and item data come from the community wiki gamecodex.pro (game version 1.0.1, checked 5 December 2026). The developer's comments on failure penalties are from Inven Global's coverage. Item values may change with patches."
@@ -96,9 +96,27 @@ The game has a set of short mini-games. Each station uses a different mix of the
 
 In co-op, one player can work the bellows and smelt while another does the next mini-game. Doing a shared action together unlocks *Friendship Is Free Labor*. See [co-op](/co-op/).
 
+<h2 id="forging-problems">Forging problems</h2>
+
+<h3 id="forge-wont-take-ingots">Forge won't take ingots</h3>
+
+The fix from the Steam discussions: you only need **the ingots and the hilt (crossguard) in your inventory**, then **add coal and water to the forge**. You don't place the ingots on the bench by hand. Check the station's recipe panel too. Each ingredient shows a count such as 5/5, and everything needs to be complete.
+
+<h3 id="hammer-not-hitting">Forging not working: hammer strikes fail</h3>
+
+Some players' strikes fail even when they hit the center. One player suspects the mouse position isn't matching the on-screen marker. Things to try:
+
+- **Update to 1.0.2+** and turn on **V-Sync** or an FPS limit. High, uncapped FPS caused several input issues at launch. See [fixes](/fixes/#stutter).
+- Turn off mouse acceleration and close overlays that capture the mouse.
+- Click **left mouse button** when the moving marker lines up with the circle.
+
+<h3 id="armorsmith-cutters">Armorsmith cutters don't work</h3>
+
+The cutting step at the Armorsmith needs a specific motion: **click once to pick up the cutters, then move the mouse in the direction they're facing** along the dashed line. The player who reported the bug got it working this way. On Linux, mouse capture is less precise. Running the game through gamescope with the mouse locked helped.
+
 <h2 id="tips">Crafting tips</h2>
 
 - **Start with jewelry when you can.** On base value per tier, jewelry earns the most.
 - **Damaged station?** A basic **Wrench (100g)** repairs it.
 - **Hammer not registering hits?** It's a known launch bug. See the [FAQ](/faq/#forging).
-- **Can't find a table after an upgrade?** One player found a "weave table" was part of a workshop module they had to buy first.
+- **Can't find a table after an upgrade?** Some stations come as a workshop module you buy separately. See [weaving a level 1 enchantment](/enchanting/#weave-level-1).

@@ -5,7 +5,7 @@ breadcrumbLabel: "Demo & playtest"
 description: "What happened to the Fantasy Blacksmith Simulator demo and playtest: dates, what they included, demo co-op, why the demo was removed, whether progress carries over, and whether the game is Early Access."
 indexTitle: "Demo and playtest"
 indexSummary: "Is the demo still up, does demo progress carry over, and is the full game Early Access?"
-order: 10
+order: 12
 shortVersion: "the free demo (from October 2026) has been removed now that the full game is out, and demo progress doesn't carry over. The full game is a full release, not Early Access. Steam refunds within two hours of playtime are your way to try it."
 reviewNote: "Based on developer replies in the Steam discussions and Inven Global's coverage of the playtest and demo. Checked 5 December 2026."
 nextReads:
