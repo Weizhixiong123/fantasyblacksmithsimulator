@@ -20,6 +20,11 @@ nextReads:
 
 Fantasy Blacksmith Simulator has **online co-op**. The store page sums it up: "While one person pumps the bellows and melts the ore, another enchants the finished gear."
 
+<figure class="shot">
+  <img src="/images/fbs-coop-forest-chopping.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Two co-op players with name tags chopping a tree together in the forest">
+  <figcaption>Co-op in the forest. Each player's name floats above their head.</figcaption>
+</figure>
+
 <h2 id="invite">How to invite friends</h2>
 
 1. **Start Steam first** and launch the game from your Steam library.

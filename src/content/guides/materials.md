@@ -31,6 +31,11 @@ You start with Iron Ore. Higher-tier items and quality need better metals, which
 
 <h2 id="wood-gems">Wood and gems</h2>
 
+<figure class="shot">
+  <img src="/images/fbs-coop-forest-chopping.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Two co-op players chopping a tree in a colorful forest, with a CRIT hit popping up">
+  <figcaption>Chopping wood in the forest. Well-timed hits land a CRIT.</figcaption>
+</figure>
+
 - **Wood.** You chop it for weapon handles and bow parts. Logging is one of the early skills you unlock.
 - **Magic wood and gems.** The developer says the Magic Glade has "glowing gems and rare magical wood". The achievements call the forest area Elderleaf Forest.
 - **Moonshard Mine.** The name suggests crystals and gems. See [locations](/locations/#moonshard-mine).

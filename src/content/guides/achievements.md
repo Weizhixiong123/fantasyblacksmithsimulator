@@ -17,6 +17,11 @@ nextReads:
     href: "/beginner-guide/"
 ---
 
+<figure class="shot">
+  <img src="/images/fbs-goblin-hammer.webp" width="1280" height="720" loading="lazy" decoding="async" alt="A goblin being bonked with a hammer, the action behind the BONK! achievement">
+  <figcaption>BONK!: chase away your first goblin with the hammer.</figcaption>
+</figure>
+
 <h2 id="early">Early game</h2>
 
 | Achievement | How to unlock | Players |

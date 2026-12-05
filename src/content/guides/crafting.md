@@ -33,9 +33,14 @@ Every item follows the same chain:
 
 <h2 id="stations">The four production stations</h2>
 
-Each station unlocks its own quality track (Rare, Epic, Legendary). See [item quality](/forge-level-and-helpers/#quality). Your first Weapons Station costs **100 gold**.
+Each station unlocks its own quality track (Rare, Epic, Legendary). See [item quality](/forge-level-and-helpers/#quality). In-game they're called the **Weaponsmith**, **Armorsmith** and **Bower**, plus a jewelry station, and each one levels up separately (for example "Weaponsmith Lvl. 1"). Your first Weaponsmith costs **100 gold**.
 
-<h3 id="weapons">Weapons Station</h3>
+<h3 id="weapons">Weaponsmith (weapons)</h3>
+
+<figure class="shot">
+  <img src="/images/fbs-weaponsmith-station.webp" width="1280" height="720" loading="lazy" decoding="async" alt="The Weaponsmith station at level 1 with the Knight Longsword recipe showing 5 of 5 ingots and crossguards">
+  <figcaption>Weaponsmith Lvl. 1 with the Knight Longsword recipe. Both ingredients are at 5/5 and ready to craft.</figcaption>
+</figure>
 
 | Tier | Item | Base value |
 |---|---|---|
@@ -43,9 +48,9 @@ Each station unlocks its own quality track (Rare, Epic, Legendary). See [item qu
 | 2 | Dwarf Battleaxe | 43g |
 | 3 | Elven Claymore | 80g |
 
-Knight Longsword recipe: **5 Steel Ingots + 5 Oathbound Crossguards**.
+Knight Longsword recipe: **5 Steel Ingots + 5 Oathbound Crossguards**. The official screenshot above shows the same 5/5 + 5/5 recipe.
 
-<h3 id="armor">Armor Station</h3>
+<h3 id="armor">Armorsmith (armor)</h3>
 
 | Tier | Item | Base value |
 |---|---|---|
@@ -53,7 +58,7 @@ Knight Longsword recipe: **5 Steel Ingots + 5 Oathbound Crossguards**.
 | 2 | Celestial Helm | 50g |
 | 3 | Dragonshell Armor | 88g |
 
-<h3 id="bows">Bow Station</h3>
+<h3 id="bows">Bower (bows)</h3>
 
 | Tier | Item | Base value |
 |---|---|---|
@@ -61,7 +66,7 @@ Knight Longsword recipe: **5 Steel Ingots + 5 Oathbound Crossguards**.
 | 2 | Thunder Crossbow | 60g |
 | 3 | Dwarf Musket | 98g |
 
-<h3 id="jewelry">Jewelry Station</h3>
+<h3 id="jewelry">Jewelry station</h3>
 
 | Tier | Item | Base value |
 |---|---|---|
@@ -72,6 +77,11 @@ Knight Longsword recipe: **5 Steel Ingots + 5 Oathbound Crossguards**.
 Base values are before quality and enchantment bonuses. Jewelry has the highest base value at each tier, and the Bow Station is next.
 
 <h2 id="minigames">Crafting mini-games</h2>
+
+<figure class="shot">
+  <img src="/images/fbs-cutting-minigame.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Cutting a shield shape out of a metal sheet along a dashed line">
+  <figcaption>The cutting mini-game at the Armorsmith: move the mouse along the dashed outline.</figcaption>
+</figure>
 
 The game has a set of short mini-games. Each station uses a different mix of them:
 

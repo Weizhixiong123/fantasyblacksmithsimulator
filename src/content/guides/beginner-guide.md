@@ -37,6 +37,11 @@ The first smelt unlocks *It's Getting Hot in Here*.
 
 <h2 id="craft">3. Craft your first item</h2>
 
+<figure class="shot">
+  <img src="/images/fbs-forging-anvil.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Hammering a glowing blade on the anvil during the forge mini-game">
+  <figcaption>The forge mini-game: hit when the marker lines up. Left mouse button to strike.</figcaption>
+</figure>
+
 Place your ingots at a production station and forge the item. Hammering is a timing mini-game. Failing doesn't cost materials, so just retry. All stations and items are in the [crafting guide](/crafting/).
 
 - A few players report hammer strikes failing even when they hit the center, or a station refusing ingots. These threads have no fix yet. See the [FAQ](/faq/#forging) for what to try.
@@ -46,14 +51,24 @@ Crafting at least one item at **every production station** unlocks *I Can Make A
 
 <h2 id="shop">4. Open the shop and make a sale</h2>
 
+<figure class="shot">
+  <img src="/images/fbs-shop-customers.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Customers lined up at the shop counter, each asking for a Knight Longsword">
+  <figcaption>Customers at the counter show what they want in speech bubbles. Here it's Knight Longswords.</figcaption>
+</figure>
+
 Open your shop to customers (*Please Buy Something*) and sell your first item (*STONKS*). From here the loop is: craft, sell, put the gold into upgrades.
 
 <h2 id="hazards">5. Fires and goblins</h2>
 
+<figure class="shot">
+  <img src="/images/fbs-goblin-hammer.webp" width="1280" height="720" loading="lazy" decoding="async" alt="A green goblin named Rumbo being hit with a hammer in the workshop doorway">
+  <figcaption>Goblins wander in. Hit them with your hammer. An early quest asks you to do it three times.</figcaption>
+</figure>
+
 Two early events interrupt the loop:
 
 - **Fires.** Something in the workshop can catch fire. Putting it out unlocks *This Is Fine*. Deal with it right away.
-- **Goblins.** Goblins show up to cause trouble. Chasing one away unlocks *BONK!*. Later, a dwarf assistant can guard the workshop for you.
+- **Goblins.** Goblins show up to cause trouble. Hit them with your hammer to chase them off. An early quest, *Hit Goblins with a Hammer*, asks for three. The first one unlocks *BONK!*. Later, a dwarf assistant can guard the workshop for you.
 
 <h2 id="next">6. What to aim for next</h2>
 
@@ -64,6 +79,8 @@ Two early events interrupt the loop:
 5. **Enchant your first item** (*It's Not Witchcraft*). Only about a third of players have done this so far, so many people skip it in the first days.
 
 <h2 id="tips">Quick tips</h2>
+
+- **Watch the clock.** The top-right corner shows the time and day. Some things, like Nightbloom Flowers, only happen at night.
 
 - **Playing with friends?** Host a private session and invite them through Steam. See the [co-op guide](/co-op/).
 - **No controller support.** A player in the discussions quotes the developer saying it isn't planned. Players say the game runs well on Steam Deck.

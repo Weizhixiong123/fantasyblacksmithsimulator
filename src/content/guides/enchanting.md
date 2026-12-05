@@ -31,6 +31,13 @@ Only about a third of players have enchanted an item so far, which fits a mid-ga
 
 <h2 id="recipes">Enchant recipes</h2>
 
+The enchant itself is a mini-game. You trace ("circle") a glowing rune on the enchanting disc.
+
+<figure class="shot">
+  <img src="/images/fbs-enchantment-rune.webp" width="1280" height="720" loading="lazy" decoding="async" alt="The enchantment mini-game: tracing a glowing pink rune on a golden enchanting disc">
+  <figcaption>The enchantment mini-game: circle the rune by tracing the glowing path.</figcaption>
+</figure>
+
 Each recipe takes:
 
 - **10 pieces of the same item**, such as 10 Knight Longswords, and

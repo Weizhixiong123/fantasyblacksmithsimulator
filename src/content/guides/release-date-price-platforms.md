@@ -17,6 +17,11 @@ nextReads:
     href: "/demo-and-playtest/"
 ---
 
+<figure class="shot">
+  <img src="/images/fbs-town-workshop.webp" width="1280" height="720" loading="lazy" decoding="async" alt="The blacksmith workshop in a sunny fantasy town, with a well and a trader's wagon out front">
+  <figcaption>Your workshop in town, from the official Steam screenshots.</figcaption>
+</figure>
+
 <h2 id="release-date">Release date</h2>
 
 **Out now. Released on 3 December 2026** on Steam.

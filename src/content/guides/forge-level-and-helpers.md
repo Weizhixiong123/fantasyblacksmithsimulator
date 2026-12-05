@@ -49,12 +49,31 @@ The store page also says rare finds from the mines and forest turn into "pricele
 
 <h2 id="assistants">Dwarf assistants</h2>
 
-There are **four dwarf assistants**. The store page says helpers can forge gear, gather materials and guard your workshop.
+<figure class="shot">
+  <img src="/images/fbs-dwarf-assistants.webp" width="1280" height="720" loading="lazy" decoding="async" alt="The dwarf assistants panel showing Orik the Assistant, Kazgar the Prospector, and the locked Tinkerer and Blacksmith">
+  <figcaption>The assistants panel. Each dwarf has task types and a priority list you can reorder.</figcaption>
+</figure>
+
+There are **four dwarf assistants**. The assistants panel shows each one's role:
+
+| Dwarf | Role | What they do |
+|---|---|---|
+| **Orik** | Assistant | "A young assistant dwarf who helps keep the forge clean." Tasks: cleaning debris, mopping up footprints, cleaning trash. A second task type (ingot icon) is also available. |
+| **Kazgar** | Prospector | "Eager to uncover new ore and gem deposits, as well as rare wood." Task types: mining, chopping and more. Priority list: Coal, Iron Ore, Mithril Ore, Orichalcum Ore. |
+| **Harbek** | Tinkerer | "Raised by dwarves and loves tinkering about, especially with a mug of ale nearby." Unlocks later. |
+| **Orgrim** | Blacksmith | "An experienced dwarf blacksmith who has joined you to help you master the craft." Unlocks later. |
+
+You can **reorder each dwarf's task priority**. For example, put Iron Ore above Coal on Kazgar when you're short of metal. The store page also says helpers can guard your workshop.
 
 - **First hire:** *I Have People for That* (45.8% of players).
 - **All four:** *Middle Management* (5.2%).
 - **Beer:** your workers drink beer. Having them finish their first barrel unlocks *Beer Is a Business Expense*. Keep a barrel stocked.
 - **Guarding:** a guard is the long-term answer to goblins and thieves.
+
+<figure class="shot">
+  <img src="/images/fbs-bard-town.webp" width="1280" height="720" loading="lazy" decoding="async" alt="A bard playing a lute in the town square outside the workshop">
+  <figcaption>The Bard (Lvl. 1) plays outside the shop. He was in the demo too.</figcaption>
+</figure>
 
 In the demo, besides assistants you could also bring in a **bard** to change the workshop's atmosphere.
 

@@ -400,6 +400,34 @@ strong { color: #fbf3e2; }
 }
 .guide-index a > span:last-child { color: var(--sage-ash); }
 
+/* ---------- Screenshots: framed like a picture hung on the workshop wall ---------- */
+
+.shot {
+  max-width: var(--measure);
+  margin: var(--space-3) 0;
+}
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 3px solid var(--oak);
+  border-radius: 4px;
+  box-shadow: 0 0 0 1px var(--brass), 0 10px 24px -12px rgba(0, 0, 0, 0.7);
+  background: var(--pine-deep);
+}
+.shot figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.95rem;
+  color: var(--sage-ash);
+}
+.shot--hero {
+  max-width: none;
+  margin: var(--space-4) 0 0;
+}
+.shot--hero img { max-height: 30rem; }
+
 /* ---------- Article pages ---------- */
 
 .article-head {

@@ -31,6 +31,11 @@ The developer says over **40,000 players** took part in the closed and public pl
 
 <h2 id="demo">What the demo included</h2>
 
+<figure class="shot">
+  <img src="/images/fbs-cutting-minigame.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Cutting a shield shape from sheet metal, one of the crafting mini-games">
+  <figcaption>Shield crafting was in the demo. This is the cutting step.</figcaption>
+</figure>
+
 - The tutorial and the first upgrade levels, up to **level 4**. The developer described it as "roughly the first hour and a half".
 - Crafting swords, shields, bows and necklaces.
 - Mining ore, logging and hauling materials.

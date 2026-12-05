@@ -21,6 +21,11 @@ The store page says you go out into the world for "precious metals, radiant gems
 
 <h2 id="forgotten-mine">Forgotten Dwarven Mine</h2>
 
+<figure class="shot">
+  <img src="/images/fbs-mine-crystals.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Mining ore with a pickaxe in a cave lit by large green crystals">
+  <figcaption>Mining underground. Look for ore nodes, crystals and the Gnomish Water Tube.</figcaption>
+</figure>
+
 The first gathering area most players visit, with iron and mithril. See [materials](/materials/#metals). 55.4% of players have teleported here (*Diggy Diggy Hole*). The store page calls it the Forgotten Mines.
 
 <h3 id="orichalcum">Orichalcum zone</h3>
