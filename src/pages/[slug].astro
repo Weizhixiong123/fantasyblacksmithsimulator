@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import GuideLayout from '../layouts/GuideLayout.astro';
+import AdSlot from '../components/AdSlot.astro';
 
 export async function getStaticPaths() {
   const guides = await getCollection('guides');
@@ -12,6 +13,13 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+
+// Split the rendered guide before its second h2 so a mid-article ad can sit
+// between sections. Falls back to the plain <Content /> if that isn't possible.
+const html = entry.rendered?.html ?? '';
+const firstH2 = html.indexOf('<h2');
+const secondH2 = firstH2 === -1 ? -1 : html.indexOf('<h2', firstH2 + 3);
+const parts = secondH2 > 0 ? [html.slice(0, secondH2), html.slice(secondH2)] : null;
 
 // Guides use raw <h2 id="..."> headings, so build the page contents list from the source.
 const toc = [...(entry.body ?? '').matchAll(/<h2 id="([^"]+)">([\s\S]*?)<\/h2>/g)].map((m) => ({
@@ -30,5 +38,13 @@ const toc = [...(entry.body ?? '').matchAll(/<h2 id="([^"]+)">([\s\S]*?)<\/h2>/g
   nextReads={entry.data.nextReads}
   toc={toc}
 >
-  <Content />
+  {parts ? (
+    <>
+      <Fragment set:html={parts[0]} />
+      <AdSlot slot="inline" />
+      <Fragment set:html={parts[1]} />
+    </>
+  ) : (
+    <Content />
+  )}
 </GuideLayout>

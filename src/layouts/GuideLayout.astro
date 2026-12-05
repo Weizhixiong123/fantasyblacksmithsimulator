@@ -1,5 +1,6 @@
 ---
 import BaseLayout from './BaseLayout.astro';
+import AdSlot from '../components/AdSlot.astro';
 
 interface TocItem {
   id: string;
@@ -48,9 +49,13 @@ const {
         <p class="review-note">{reviewNote}</p>
       </div>
 
+      <AdSlot slot="banner" />
+
       <div class="prose">
         <slot />
       </div>
+
+      <AdSlot slot="native" />
 
       <nav class="next-read" aria-label="Next">
         <h2>Read next</h2>
@@ -62,15 +67,18 @@ const {
       </nav>
     </article>
 
-    {toc.length > 1 && (
-      <nav class="page-toc" aria-label="On this page">
-        <p class="page-toc__title">On this page</p>
-        <ol>
-          {toc.map((item) => (
-            <li><a href={`#${item.id}`}>{item.text}</a></li>
-          ))}
-        </ol>
-      </nav>
-    )}
+    <aside class="page-side">
+      {toc.length > 1 && (
+        <nav class="page-toc" aria-label="On this page">
+          <p class="page-toc__title">On this page</p>
+          <ol>
+            {toc.map((item) => (
+              <li><a href={`#${item.id}`}>{item.text}</a></li>
+            ))}
+          </ol>
+        </nav>
+      )}
+      <AdSlot slot="sidebar" />
+    </aside>
   </main>
 </BaseLayout>

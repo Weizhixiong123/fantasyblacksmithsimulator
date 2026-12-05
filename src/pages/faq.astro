@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import AdSlot from '../components/AdSlot.astro';
 
 const faqs = [
   {
@@ -113,17 +114,24 @@ const jsonLd = {
         </div>
       </div>
 
+      <AdSlot slot="banner" />
+
       <figure class="shot">
         <img src="/images/fbs-storage-racks.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Wooden storage racks full of swords, with counters showing 14 of 16 and 16 of 16 slots used">
         <figcaption>Storage racks show how many slots are used. If one stops responding, see the warehouse bug below.</figcaption>
       </figure>
 
-      {faqs.map((item) => (
-        <details id={item.id} open={item.open}>
-          <summary>{item.question}</summary>
-          <p set:html={item.answer} />
-        </details>
+      {faqs.map((item, i) => (
+        <>
+          <details id={item.id} open={item.open}>
+            <summary>{item.question}</summary>
+            <p set:html={item.answer} />
+          </details>
+          {i === 3 && <AdSlot slot="inline" />}
+        </>
       ))}
+
+      <AdSlot slot="native" />
 
       <nav class="next-read" aria-label="Next">
         <h2>Read next</h2>
@@ -135,13 +143,16 @@ const jsonLd = {
       </nav>
     </article>
 
-    <nav class="page-toc" aria-label="Questions on this page">
-      <p class="page-toc__title">Questions</p>
-      <ol>
-        {faqs.map((item) => (
-          <li><a href={`#${item.id}`}>{item.question}</a></li>
-        ))}
-      </ol>
-    </nav>
+    <aside class="page-side">
+      <nav class="page-toc" aria-label="Questions on this page">
+        <p class="page-toc__title">Questions</p>
+        <ol>
+          {faqs.map((item) => (
+            <li><a href={`#${item.id}`}>{item.question}</a></li>
+          ))}
+        </ol>
+      </nav>
+      <AdSlot slot="sidebar" />
+    </aside>
   </main>
 </BaseLayout>

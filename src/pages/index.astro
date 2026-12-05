@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ForgeChecklist from '../components/ForgeChecklist.astro';
+import AdSlot from '../components/AdSlot.astro';
 
 const guides = (await getCollection('guides')).sort((a, b) => a.data.order - b.data.order);
 
@@ -69,6 +70,10 @@ const iconPaths: Record<string, string> = {
 
       <ForgeChecklist />
     </section>
+
+    <div class="wrap">
+      <AdSlot slot="banner" />
+    </div>
 
     <section class="guide-index wrap" aria-labelledby="guides-title">
       <h2 id="guides-title">Guides</h2>

@@ -1,0 +1,58 @@
+---
+// Ad placements (bauval.org network). Keys come from the network dashboard.
+//   banner  - 728x90 on screens >= 768px, 320x50 below that (only one loads)
+//   sidebar - 300x250, only on wide screens where the side column is shown
+//   inline  - 300x250 mid-article, only below 72rem (wide screens get the sidebar unit)
+//   native  - responsive native unit, once per page
+// The banner units read a global `atOptions` when their loader runs, so each
+// slot sets it and writes its loader synchronously, in document order.
+interface Props {
+  slot: 'banner' | 'sidebar' | 'inline' | 'native';
+}
+
+const { slot } = Astro.props;
+---
+{slot === 'banner' && (
+  <div class="ad-slot ad-slot--banner" aria-label="Advertisement">
+    <script is:inline data-cfasync="false">
+      (function () {
+        var wide = window.matchMedia('(min-width: 768px)').matches;
+        window.atOptions = wide
+          ? { key: '7c65f7049f2d4f4b2d1d8849ac2f16d6', format: 'iframe', height: 90, width: 728, params: {} }
+          : { key: '13775cbaf817812b5207059a156a14e4', format: 'iframe', height: 50, width: 320, params: {} };
+        document.write('<script data-cfasync="false" src="https://bauval.org/22/' + window.atOptions.key + '"><\/script>');
+      })();
+    </script>
+  </div>
+)}
+
+{slot === 'sidebar' && (
+  <div class="ad-slot ad-slot--sidebar" aria-label="Advertisement">
+    <script is:inline data-cfasync="false">
+      (function () {
+        if (!window.matchMedia('(min-width: 72rem)').matches) return;
+        window.atOptions = { key: 'e0d950ecff200a39a440b96045ba50e4', format: 'iframe', height: 250, width: 300, params: {} };
+        document.write('<script data-cfasync="false" src="https://bauval.org/22/e0d950ecff200a39a440b96045ba50e4"><\/script>');
+      })();
+    </script>
+  </div>
+)}
+
+{slot === 'inline' && (
+  <div class="ad-slot ad-slot--inline" aria-label="Advertisement">
+    <script is:inline data-cfasync="false">
+      (function () {
+        if (window.matchMedia('(min-width: 72rem)').matches) return;
+        window.atOptions = { key: 'e0d950ecff200a39a440b96045ba50e4', format: 'iframe', height: 250, width: 300, params: {} };
+        document.write('<script data-cfasync="false" src="https://bauval.org/22/e0d950ecff200a39a440b96045ba50e4"><\/script>');
+      })();
+    </script>
+  </div>
+)}
+
+{slot === 'native' && (
+  <div class="ad-slot ad-slot--native" aria-label="Advertisement">
+    <script is:inline async data-cfasync="false" src="https://bauval.org/21/e54e203da633bc42eb63c61f9fc6407d"></script>
+    <div id="container-e54e203da633bc42eb63c61f9fc6407d"></div>
+  </div>
+)}

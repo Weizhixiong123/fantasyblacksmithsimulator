@@ -450,15 +450,15 @@ strong { color: #fbf3e2; }
 .page-main details,
 .page-main .next-read { max-width: none; }
 
-.page-toc { display: none; }
+.page-side { display: none; }
 
-@media (min-width: 68rem) {
+@media (min-width: 72rem) {
   .page-grid {
-    grid-template-columns: minmax(0, 46rem) 15rem;
+    grid-template-columns: minmax(0, 46rem) 18.75rem;
     justify-content: space-between;
     column-gap: var(--space-5);
   }
-  .page-toc {
+  .page-side {
     display: block;
     position: sticky;
     top: var(--space-3);
@@ -466,6 +466,8 @@ strong { color: #fbf3e2; }
     max-height: calc(100vh - 3rem);
     overflow-y: auto;
     margin-top: 9.5rem;
+  }
+  .page-toc {
     padding: var(--space-2) 0 var(--space-2) var(--space-2);
     border-left: 3px solid var(--oak);
   }
@@ -492,6 +494,35 @@ strong { color: #fbf3e2; }
   text-decoration: none;
 }
 .page-toc a:hover { color: var(--brass-bright); }
+
+/* Ad slots: space is reserved so the page doesn't jump when ads load */
+.ad-slot {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+.ad-slot--banner {
+  min-height: 50px;
+  margin: var(--space-3) 0 var(--space-2);
+}
+@media (min-width: 768px) {
+  .ad-slot--banner { min-height: 90px; }
+}
+.ad-slot--sidebar {
+  min-height: 250px;
+  margin-top: var(--space-3);
+}
+.ad-slot--inline {
+  min-height: 250px;
+  margin: var(--space-3) 0;
+}
+@media (min-width: 72rem) {
+  .ad-slot--inline { display: none; }
+}
+.ad-slot--native {
+  display: block;
+  margin-top: var(--space-4);
+}
 
 /* Anchor jumps land below the top edge, not flush against it */
 .prose [id], details[id] { scroll-margin-top: var(--space-3); }
