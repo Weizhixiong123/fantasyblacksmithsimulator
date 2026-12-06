@@ -54,6 +54,8 @@ Use a **private** or friends-only session. In the Steam discussions a player rep
 - **Friend can't join a public lobby**: switch to a private session and send a Steam invite instead. The developer recommends this and says they're working on a fix.
 - **Joining during the playtest or demo**: the July 2026 playtest had the same issues. The full game uses the same invite flow. The demo has now been removed. See [demo and playtest](/demo-and-playtest/).
 
+For full step-by-step troubleshooting (firewall, version mismatch, black screens, and host saves), see [MP deactivated and co-op join fixes](/coop-multiplayer-error-fix/).
+
 <h2 id="tips">Co-op tips</h2>
 
 - **Split the jobs.** One player smelts and works the bellows, another forges or enchants, and a third can gather in the [mines](/locations/).

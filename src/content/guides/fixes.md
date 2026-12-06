@@ -40,9 +40,11 @@ The game won't start and shows an IL2CPP error. Several players have hit this si
 6. **Run Steam as administrator** once, and install pending Windows updates.
 7. If none of that works, **reinstall** the game.
 
+For the full symptom lookup and save-loading crash steps, see the [IL2CPP crash fix guide](/il2cpp-crash-fix/).
+
 <h2 id="mp-deactivated">"Steam application not running. MP deactivated"</h2>
 
-Multiplayer gets disabled even though Steam is open. The player who reported it says **fully restarting Steam** clears the error. Close Steam from the system tray, open it again, and launch the game from your library. More multiplayer help is in the [co-op guide](/co-op/#fixes).
+Multiplayer gets disabled even though Steam is open. The player who reported it says **fully restarting Steam** clears the error. Close Steam from the system tray, open it again, and launch the game from your library. More multiplayer help is in the [co-op guide](/co-op/#fixes) and [MP deactivated & co-op error fixes](/coop-multiplayer-error-fix/).
 
 <h2 id="stutter">Stuttery movement and FPS</h2>
 

@@ -34,6 +34,11 @@
 | `/release-date-price-platforms/` | fantasy blacksmith simulator release date / price / platforms / ps5 / xbox / switch / console / steam / review | `src/content/guides/release-date-price-platforms.md` |
 | `/fixes/` | fantasy blacksmith simulator il2cpp / mp deactivated / stutter / rebinding keys / fix | `src/content/guides/fixes.md` |
 | `/shop-and-workers/` | fantasy blacksmith simulator assistant not working / prospector / thief / goblins / furniture | `src/content/guides/shop-and-workers.md` |
+| `/il2cpp-crash-fix/` | fantasy blacksmith simulator failed to load il2cpp / gameassembly.dll / crash fix | `src/content/guides/il2cpp-crash-fix.md` |
+| `/coop-multiplayer-error-fix/` | fantasy blacksmith simulator mp deactivated / co-op error / cant join | `src/content/guides/coop-multiplayer-error-fix.md` |
+| `/enchanting-level-1-guide/` | fantasy blacksmith simulator weave level 1 enchantment / enchanting module | `src/content/guides/enchanting-level-1-guide.md` |
+| `/dwarf-assistants-not-working-fix/` | fantasy blacksmith simulator dwarf assistant not working / beer / kazgar | `src/content/guides/dwarf-assistants-not-working-fix.md` |
+| `/astral-fragments-guide/` | fantasy blacksmith simulator astral fragments / celestial helm | `src/content/guides/astral-fragments-guide.md` |
 | `/faq/` | fantasy blacksmith simulator warehouse bug / does it use ai / forging not working / il2cpp / steam deck / controller | `src/pages/faq.astro` |
 
 旧游戏页面 `/furnace-and-coke/`、`/damascus-guide/`、`/money-and-reputation/` 已删除，在 `public/_redirects` 里设了 301 跳转（Cloudflare Pages / Netlify 适用）。
@@ -68,9 +73,8 @@ pnpm preview
 2. **用实际游戏核对内容**：页面内容来自社区攻略摘要，暂未在当前版本实测。核对后补上原创截图（并写 alt 文本），再更新各页 `reviewNote`。
 3. **验证关键词**：核对 Google Trends（7/30/90 天）、自动补全 A–Z、核心词与 2–3 个长尾词前十结果，按需增删内容。
 
-## 未写入、等实测后再加的内容
+## 待补充核对的内容
 
-- 金属、价格和利润表（目前没有可靠数值，所以没写）
-- 完整成就清单
-- 大马士革的具体倒入量（社区说法不一，例如“7-7-7”，尚未验证）
-- 地点与声望解锁门槛
+- 游戏内全量配方与商店价格表（目前部分数值源自社区 Wiki `gamecodex.pro` 1.0.1，待实机复核）
+- 35 个成就中的其余未抓取成就（2026-12-05 已抓取 26 个）
+- 声望具体获取公式与后续版本更新日志（`1.0.3+`）

@@ -26,7 +26,7 @@ A common early problem is an assistant that won't smelt or craft. The fix from t
 3. **Leave free storage for the output.** If there's nowhere to put the ingots, they stop.
 4. **Keep the beer stocked.** The developer added: "don't forget about the beer for assistants". Your workers finishing their first barrel unlocks *Beer Is a Business Expense*.
 
-Also check the dwarf's **task type** and **task priority** in the assistants panel (Hold Tab). See [dwarf assistants](/forge-level-and-helpers/#assistants).
+Also check the dwarf's **task type** and **task priority** in the assistants panel (Hold Tab). See [dwarf assistants](/forge-level-and-helpers/#assistants) and our [step-by-step dwarf assistant troubleshooting](/dwarf-assistants-not-working-fix/).
 
 <h2 id="prospector">Overactive prospector fills the warehouse</h2>
 

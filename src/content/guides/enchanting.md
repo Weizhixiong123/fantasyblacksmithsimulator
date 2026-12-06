@@ -38,6 +38,8 @@ If you've unlocked enchanting but there's no weaving or enchanting table in the 
 3. The table appears in your workshop. Bring the matching items and reagents to it.
 4. Play the enchantment mini-game: **trace (circle) the rune**.
 
+For full Level 1–5 unlock steps and batching advice, see the [Level 1 enchanting & missing module guide](/enchanting-level-1-guide/).
+
 <h2 id="recipes">Enchant recipes</h2>
 
 The enchant itself is a mini-game. You trace ("circle") a glowing rune on the enchanting disc.

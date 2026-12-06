@@ -58,7 +58,7 @@ You can only gather it **at night**, which unlocks *Why Am I Working at Night?*.
 
 <h2 id="astral-fragments">Astral Fragments</h2>
 
-**Shop only.** A player asked on Steam whether the shop was the only way to get Astral Fragments, and the developer answered: "Yes, shop only." Don't spend time looking for them in the mines.
+**Shop only.** A player asked on Steam whether the shop was the only way to get Astral Fragments, and the developer answered: "Yes, shop only." Don't spend time looking for them in the mines. See the [Astral Fragments guide & Celestial Helm recipe](/astral-fragments-guide/).
 
 <h2 id="tips">Material tips</h2>
 
